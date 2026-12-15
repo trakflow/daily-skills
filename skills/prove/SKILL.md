@@ -13,6 +13,7 @@ Use the request and the product’s entry points if there is no test plan. Reuse
 
 Choose the smallest check that reaches the actual interface. Confirm the version, environment, account and starting state. Use isolated data. Avoid external effects outside the request.
 
+- **Command line.** Run the documented commands through the actual input and output streams. Check stdout, stderr and exit status separately. Where relevant, distinguish a missing input, a zero-byte stream and a valid empty collection. For large output compare all records, including the last one.
 - **Export.** Inspect the downloaded records. A success message cannot establish their contents.
 - **Repair.** Replay the original failure.
 - **Refactor.** Compare the results for the same inputs before and after the change.
