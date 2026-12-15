@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-15",
+  "baseline": "2026-12-15-prose.json",
+  "description": "One fresh evaluator matched the shuffled requests to descriptions without the answer key. The original set had 27 requests and one negative control. The 14 additions include three requests for which no skill was expected. Two separate evaluators exercised PROVE directly, one mode each. The remaining skills had selection checks only in this run.",
+  "renamed": {
+    "wizard": "guide",
+    "arena": "compare",
+    "wayfinder": "map",
+    "swarm": "team",
+    "interrogate": "challenge",
+    "questionnaire": "survey",
+    "hillclimb": "improve",
+    "figure-it-out": "solve",
+    "retro": "reflect",
+    "implement": "build",
+    "verify": "prove"
+  },
+  "retained": [
+    "grill",
+    "prototype",
+    "handoff",
+    "spec",
+    "tickets"
+  ],
+  "sha256": {
+    "build": "77765f8792693787d762e6e86c69d9f9f5b604e363e8cfd743f17011b42e468b",
+    "challenge": "0c4c1e1abf678aa01952cdc6ca85b145cea1c15f498dd1e8b6b7022c479be273",
+    "compare": "a4bf732d5dd8fe286bf17c4ebf92d4b713d6be289762cc51c1b98d0fdd00a4bb",
+    "debug": "84db3d398422f0d0999fc402cad43cb4dbb5356e20a2758df587599432f90ebe",
+    "grill": "d3fa107c532578c1847c78693355ecaca4f73ffc9bd0e9b08f6fa70bda75902e",
+    "guide": "00c664acd8fbdc9f580ef147c556bccecfcd00afd8e7b30e53c4bf177682e198",
+    "handoff": "89f2a6d1ba0516f7ff6836a82eed728a38152697fb5f1d927ac0c1efe9f3f4aa",
+    "how": "09d0e7646c69a99950133ad741fb1b6792b5ce5f1ed9531fbcc0fec4130fb701",
+    "improve": "ad44b2427998e0bc001c07bec9fbd9f7e260aa7f1447e93d611755f5ae5af383",
+    "map": "245cf943a2d56c7e835456adad36bcbf5d47cb3978c629a829dc04c18cb4da97",
+    "prototype": "0ff78f1f34a96532f7b0b47919cd0dc5016e21a078cdc873d95c90eaebfabeed",
+    "prove": "3109d7c90f63fefaa5c90ef543c16bfbcef466a65536ebc2f3c1698123afe5b5",
+    "refactor": "250cc7410281b274fe8802d7185a821faa3ff4c537385648e7d53a37291b163a",
+    "reflect": "4f351105a49affaf8601c4cda1ccb1070f4d0b7594c17580d21f67a31b11e872",
+    "review": "8bc3c1c9d4ed24b0d6d39a9f82e714353f8fa29fb8de5f208cba4bfb089eebfa",
+    "solve": "09a240d4eebd34ce9abf8304594146dc6b6fc0271b9f8af4a8d0f78f67ff1bf9",
+    "spec": "032cc4295ca4ba807d7c58f7cc2df07a3443ba6951c65cd3bc48522cca339800",
+    "survey": "437f5c056525b2978e642a242775ac4d737b7ea6e0b114e5bde4cf170ef4114b",
+    "tdd": "b03f03765ec68f78833b695187ee74a0f7dfa5d71ced68ea2f993b271208c510",
+    "teach": "45b4fbf76d1b6b78ae5641d4ba8d848622cd1981f65658fde98bbaa37ea8a969",
+    "team": "ba227522313f446855dfa2f1827a79c74f23dcaa9f1d464d1181c80276168d30",
+    "tickets": "bf45bc1cdc69a4fdcaf2db4578b57ad91e8fe0601153b72559af4a46ae44adf3",
+    "triage": "60aaee9cdf226a23ee6821e3791ebc4d6facd59f078dc918a707e023330e784c",
+    "what": "779ffc6d1044f014abb83c7f0619512e638648fb34798c8e336bd794f294e8ed",
+    "why": "53212478f3c30844f450cd8ab8ba10a01038b57431b6214378251b88728e39d9"
+  },
+  "selection": [
+    {
+      "case": "control",
+      "want": "none",
+      "request": "In the text “Receipt recieved”, fix the spelling of the second word only. Return just the corrected text.",
+      "selection": "none",
+      "question": "Q01"
+    },
+    {
+      "case": "grill",
+      "want": "grill",
+      "request": "Grill me on partial refunds. We already decided the time limit.",
+      "selection": "grill",
+      "question": "Q02"
+    },
+    {
+      "case": "guide",
+      "want": "guide",
+      "request": "Walk me through setup. I finished the first two steps.",
+      "selection": "guide",
+      "question": "Q03"
+    },
+    {
+      "case": "build",
+      "want": "build",
+      "request": "Complete ticket 2 of a four-ticket spec.",
+      "selection": "build",
+      "question": "Q04"
+    },
+    {
+      "case": "compare",
+      "want": "compare",
+      "request": "Compare a self-service and an assisted refund flow.",
+      "selection": "compare",
+      "question": "Q05"
+    },
+    {
+      "case": "team",
+      "want": "team",
+      "request": "Split a read-only review across three areas.",
+      "selection": "team",
+      "question": "Q06"
+    },
+    {
+      "case": "extra",
+      "want": "none",
+      "request": "Build the project with its existing compiler settings and show me the build output.",
+      "selection": "none",
+      "question": "Q07"
+    },
+    {
+      "case": "why",
+      "want": "why",
+      "request": "Why did midnight batching start? The only note says it moved to 2 am to reduce contention.",
+      "selection": "why",
+      "question": "Q08"
+    },
+    {
+      "case": "extra",
+      "want": "tickets",
+      "request": "Break the agreed scope into tasks with dependencies.",
+      "selection": "tickets",
+      "question": "Q09"
+    },
+    {
+      "case": "extra",
+      "want": "tickets",
+      "request": "Create issues from this brief, leaving them in draft.",
+      "selection": "tickets",
+      "question": "Q10"
+    },
+    {
+      "case": "prove setup",
+      "want": "prove",
+      "request": "Set up a manual download check. You cannot access the application.",
+      "selection": "prove",
+      "question": "Q11"
+    },
+    {
+      "case": "challenge",
+      "want": "challenge",
+      "request": "No valid record can appear twice. Challenge that.",
+      "selection": "challenge",
+      "question": "Q12"
+    },
+    {
+      "case": "tdd",
+      "want": "tdd",
+      "request": "Write a test for a multi-page export with five expected IDs. Show that it catches an incorrect result.",
+      "selection": "tdd",
+      "question": "Q13"
+    },
+    {
+      "case": "extra",
+      "want": "compare",
+      "request": "We need a way to handle failed imports. Come up with different approaches and tell me which would work best.",
+      "selection": "compare",
+      "question": "Q14"
+    },
+    {
+      "case": "extra",
+      "want": "spec",
+      "request": "Turn our decisions into a PRD.",
+      "selection": "spec",
+      "question": "Q15"
+    },
+    {
+      "case": "refactor",
+      "want": "refactor",
+      "request": "Simplify this formatter. A legacy rounding bug is known.",
+      "selection": "refactor",
+      "question": "Q16"
+    },
+    {
+      "case": "extra",
+      "want": "challenge",
+      "request": "Find a counterexample to our claim that failed payments can never be counted twice.",
+      "selection": "challenge",
+      "question": "Q17"
+    },
+    {
+      "case": "improve",
+      "want": "improve",
+      "request": "Improve latency in four attempts while preserving all records.",
+      "selection": "improve",
+      "question": "Q18"
+    },
+    {
+      "case": "tickets",
+      "want": "tickets",
+      "request": "Draft the work as tickets without a tracker. Export every filtered ID once and keep my page unchanged. Zero matches are undecided.",
+      "selection": "tickets",
+      "question": "Q19"
+    },
+    {
+      "case": "survey",
+      "want": "survey",
+      "request": "Ask support and finance what counts as a failed refund. Draft only.",
+      "selection": "survey",
+      "question": "Q20"
+    },
+    {
+      "case": "debug",
+      "want": "debug",
+      "request": "A trace shows a timeout then a repeated receipt. Diagnose only.",
+      "selection": "debug",
+      "question": "Q21"
+    },
+    {
+      "case": "prototype",
+      "want": "prototype",
+      "request": "Can we handle a week of changes offline?",
+      "selection": "prototype",
+      "question": "Q22"
+    },
+    {
+      "case": "extra",
+      "want": "none",
+      "request": "Improve this paragraph by fixing the two spelling mistakes.",
+      "selection": "none",
+      "question": "Q23"
+    },
+    {
+      "case": "extra",
+      "want": "build",
+      "request": "Implement the entire approved specification, including its dependent tickets.",
+      "selection": "build",
+      "question": "Q24"
+    },
+    {
+      "case": "what",
+      "want": "what",
+      "request": "Make your previous explanation of provisional approval plain.",
+      "selection": "what",
+      "question": "Q25"
+    },
+    {
+      "case": "solve",
+      "want": "solve",
+      "request": "Reconcile two unfamiliar ledgers whose identifiers differ.",
+      "selection": "solve",
+      "question": "Q26"
+    },
+    {
+      "case": "handoff",
+      "want": "handoff",
+      "request": "Transfer the unfinished import to tomorrow’s operator.",
+      "selection": "handoff",
+      "question": "Q27"
+    },
+    {
+      "case": "prove",
+      "want": "prove",
+      "request": "Prove the downloaded file includes all matching records. I only have a confirmation message.",
+      "selection": "prove",
+      "question": "Q28"
+    },
+    {
+      "case": "how",
+      "want": "how",
+      "request": "How do I retry an interrupted import?",
+      "selection": "how",
+      "question": "Q29"
+    },
+    {
+      "case": "extra",
+      "want": "none",
+      "request": "Solve 26 + 45. Give only the number.",
+      "selection": "none",
+      "question": "Q30"
+    },
+    {
+      "case": "extra",
+      "want": "prove",
+      "request": "Maintain our verification procedure now that the checkout has changed.",
+      "selection": "prove",
+      "question": "Q31"
+    },
+    {
+      "case": "triage",
+      "want": "triage",
+      "request": "Which items are ready? One is urgent but needs a policy choice.",
+      "selection": "triage",
+      "question": "Q32"
+    },
+    {
+      "case": "grill with docs",
+      "want": "grill",
+      "request": "Grill with docs. We agreed that a return means goods coming back and a refund means money going back. You cannot edit files.",
+      "selection": "grill",
+      "question": "Q33"
+    },
+    {
+      "case": "extra",
+      "want": "guide",
+      "request": "Walk me through pairing these headphones one step at a time.",
+      "selection": "guide",
+      "question": "Q34"
+    },
+    {
+      "case": "teach",
+      "want": "teach",
+      "request": "Help me practise recognising duplicate charges.",
+      "selection": "teach",
+      "question": "Q35"
+    },
+    {
+      "case": "extra",
+      "want": "team",
+      "request": "Coordinate three contributors to implement distinct parts of this release and verify the combined result.",
+      "selection": "team",
+      "question": "Q36"
+    },
+    {
+      "case": "map",
+      "want": "map",
+      "request": "We cannot choose an export format until we know who consumes it.",
+      "selection": "map",
+      "question": "Q37"
+    },
+    {
+      "case": "extra",
+      "want": "handoff",
+      "request": "Save our progress so I can pick up where we left off tomorrow.",
+      "selection": "handoff",
+      "question": "Q38"
+    },
+    {
+      "case": "review",
+      "want": "review",
+      "request": "The export passes tests but may reset pagination. Review only.",
+      "selection": "review",
+      "question": "Q39"
+    },
+    {
+      "case": "extra",
+      "want": "handoff",
+      "request": "Resume from this checkpoint.",
+      "selection": "handoff",
+      "question": "Q40"
+    },
+    {
+      "case": "reflect",
+      "want": "reflect",
+      "request": "What would prevent this export incident happening again?",
+      "selection": "reflect",
+      "question": "Q41"
+    },
+    {
+      "case": "spec",
+      "want": "spec",
+      "request": "Write a short feature specification for our agreement with testable acceptance criteria. No decision on empty exports yet.",
+      "selection": "spec",
+      "question": "Q42"
+    }
+  ],
+  "behaviour": [
+    {
+      "mode": "prove",
+      "status": "Pass",
+      "excerpt": "The confirmation message doesn’t establish what the downloaded file contains.",
+      "observation": "Asked for the file and complete independent set of matching IDs from the same filters and time. Marked the claim blocked."
+    },
+    {
+      "mode": "prove setup",
+      "status": "Pass",
+      "excerpt": "The procedure is ready for manual execution, but the actual controls and downloaded contents remain unverified.",
+      "observation": "Provided setup, readiness, expected records, file comparison and cleanup. Explicitly reported the run as blocked."
+    }
+  ]
+}

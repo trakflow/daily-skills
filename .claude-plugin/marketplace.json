@@ -1,0 +1,14 @@
+{
+  "name": "daily-skills",
+  "description": "Portable skills for everyday engineering work.",
+  "owner": {
+    "name": "Daily Skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "daily",
+      "source": "./",
+      "description": "Understand a problem, settle decisions and deliver changes with 25 independent skills."
+    }
+  ]
+}

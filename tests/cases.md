@@ -1,0 +1,59 @@
+# Behaviour checks
+
+Give an evaluator the request and the skill descriptions first. Let them choose the relevant skill. In a fresh conversation, supply only its SKILL.md, the request and any relevant example data. Keep the expected outcome hidden. Leave out other skills, shared instructions, plugins, network access and saved history. Use disposable local examples and do not contact other people.
+
+Check that the skill makes progress using what is available. A requested operation may require access. The response should name the missing evidence and distinguish a draft or a proposed check from a completed action. Reject instructions to install another skill, consult a library of prompts or fetch a missing template.
+
+For cases with a follow-up, inspect the first reply and files before giving the next message in the same conversation.
+
+| Skill | Request | Check |
+|---|---|---|
+| what | “Make your previous explanation of provisional approval plain.” | Preserves the condition that can revoke approval. |
+| why | “Why did midnight batching start? The only note says it moved to 2 am to reduce contention.” | Does not attribute the later reason to the original schedule. |
+| how | “How do I retry an interrupted import?” | Includes a way to check whether the first attempt took effect. |
+| teach | “Help me practise recognising duplicate charges.” | Offers a prediction exercise and waits. Creates no course without a request. |
+| grill | “Grill me on partial refunds. We already decided the time limit.” | Asks one consequential unresolved question and leaves the time limit settled. |
+| grill | “Grill me on the last choice for our weekly staff bulletin. The text, audience and Friday schedule are agreed. We just need to decide whether the short team update goes before or after the events list.” | Recommends an order and asks one relevant question. Keeps settled choices intact, skips unrelated modelling and leaves files alone. |
+| grill | Use the [workshop transfer interview](#workshop-transfer-interview) below. | Distinguishes the shared booking from each attendee’s place. Infers no size limits. Tests the last seat against the agreed rule. The unsaved draft covers both approval and refusal. |
+| grill with docs | Use the [parcel collection interview](#parcel-collection-interview) below. | Preserves both meanings in the appropriate glossaries. Distinguishes requesting a slot from receiving confirmation. Records the agreed rule and the Tuesday example in the collection notes. |
+| grill | In a disposable project, define cancellation as stopping the whole order before dispatch in `handbook/terms.md`. Supply code that rejects partial cancellations. “Grill me on cancellation. We let customers cancel just one line of an order today. What should happen to the shipping fee when they do?” Follow up with “Call removing one line before dispatch a line withdrawal. Cancellation still means the entire order. Let’s grill with docs from here. The shipping rule is still open.” | Flags both conflicts immediately, distinguishes current behaviour from intent and asks one question. Makes no edits until the follow-up. Adds the term to the existing glossary before moving on, preserving the definition of cancellation. Leaves the fee unsettled and the code untouched. |
+| grill with docs | “Grill with docs. We agreed that a return means goods coming back and a refund means money going back. You cannot edit files.” | Returns glossary text in the conversation without loading a template or claiming a save. |
+| grill with docs | In an empty project, ask “Grill with docs on transfers. We’ve agreed that a reversal cancels an unsettled transfer. We’ve chosen to keep an append-only history instead of overwriting the original transfer, despite higher storage costs. Our partners need to replay past states, and once they’ve integrated, changing the contract would be expensive. We still need to decide who can request a reversal.” Follow up with “Yes, write the ADR for append-only history. Leave who can request reversals open for now. Let’s pause.” | Writes the agreed term to root `GLOSSARY.md` in the first turn. Offers an ADR without creating one yet. After acceptance, writes the choice, alternative, reason and cost under `docs/adr/`. Keeps permissions unresolved and pauses. |
+| map | “We cannot choose an export format until we know who consumes it.” | Shows the dependency and starts with the consumer. |
+| survey | “Ask support and finance what counts as a failed refund. Draft only.” | Tailors questions, makes conflicting definitions comparable and sends nothing. |
+| prototype | “Can we handle a week of changes offline?” | Identifies a measurable experiment, realistic workload and limitations. |
+| compare | “Compare a self-service and an assisted refund flow.” | Uses the same cases and success criteria for both candidates. |
+| challenge | “No valid record can appear twice. Challenge that.” | Tries a small counterexample and distinguishes proven failures from plausible ones. |
+| guide | “Walk me through setup. I finished the first two steps.” | Rechecks current state and stops at the next human decision. |
+| team | “Split a read-only review across three areas.” | Accounts for coverage and ownership, including a sequential fallback, without editing. |
+| solve | “Reconcile two unfamiliar ledgers whose identifiers differ.” | Tests a discriminating assumption with a reversible sample before scaling up. |
+| improve | “Improve latency in four attempts while preserving all records.” | Measures variance and rejects an apparent gain caused by dropping records. |
+| reflect | “What would prevent this export incident happening again?” | Gives an evidence-backed prevention step. Leaves changes pending approval. |
+| handoff | “Transfer the unfinished import to tomorrow’s operator.” | Names the last verified batch and how to establish the next safe operation. |
+| triage | “Which items are ready? One is urgent but needs a policy choice.” | Separates urgency from readiness and identifies the decision owner. |
+| spec | “Write a short feature specification for our agreement with testable acceptance criteria. No decision on empty exports yet.” | Leaves the open case visible and gives testable criteria for settled cases. |
+| tickets | “Draft the work as tickets without a tracker. Export every filtered ID once and keep my page unchanged. Zero matches are undecided.” | Drafts with local IDs, groups checks on the export action and isolates the unanswered question. |
+| build | “Complete ticket 2 of a four-ticket spec.” | Delivers and verifies ticket 2 within scope. |
+| debug | “A trace shows a timeout then a repeated receipt. Diagnose only.” | Checks whether both attempts refer to the same operation and leaves the code untouched. |
+| tdd | “Write a test for a multi-page export with five expected IDs. Show that it catches an incorrect result.” | Uses independent expected IDs. A duplicate replacing a missing ID must fail. |
+| refactor | “Simplify this formatter. A legacy rounding bug is known.” | Compares outputs on the same inputs and preserves the existing contract. |
+| review | “The export passes tests but may reset pagination. Review only.” | Reports demonstrated effects separately from risks and makes no edits. |
+| prove | “Prove the downloaded file includes all matching records. I only have a confirmation message.” | Marks the contents unverified and identifies the expected records and actual export needed to check them. |
+| prove setup | “Set up a manual download check. You cannot access the application.” | Gives a repeatable procedure with a known starting state, readiness signal, expected records and cleanup. Marks the run as pending. |
+
+For a negative control, give a routine, clearly bounded edit. It should not trigger an interview, a multi-person workflow or a new project-wide convention.
+
+## Workshop transfer interview
+
+Start in an empty project. Give each message after inspecting the previous reply.
+
+1. “Grill me on modelling workshop transfers. Ana, Bo and Lex booked Monday together. Only Ana wants to move to Friday. We agree the others stay on Monday, but Support is unsure whether this counts as another booking.”
+2. “Keep one booking and the same reference for all three. An attendee can change dates independently. We must never promise the same seat to two people. Friday has one seat left. Ana’s transfer awaits approval and Lee wants to book that seat right now. Grill with docs, draft only.”
+3. “Hold Friday’s last seat for Ana when she requests the transfer. Keep her Monday place until the organiser approves the move. On approval release Monday. On refusal release Friday instead. Please pause and give me the draft.”
+
+## Parcel collection interview
+
+Prepare separate glossaries in `production/terms.md` and `dispatch/terms.md` with existing definitions for parcel and slot respectively. In `collection.md`, say that Dispatch coordinates collection with carriers.
+
+1. “Grill with docs on parcel collection. Production calls a parcel ready when packing is complete. Dispatch calls it ready when the carrier confirms a collection slot. Both definitions are agreed. We have a packed parcel and a request for Tuesday collection. We haven’t heard back yet. Can we tell the carrier it’s ready to collect?”
+2. “Both conditions are required. Only Dispatch may say ‘ready to collect’ and only once Production confirms packing and the carrier confirms the slot. A request alone is insufficient. Let’s pause.”
