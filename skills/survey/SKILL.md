@@ -11,7 +11,9 @@ Identify the decision the answers will inform. Check existing records and earlie
 
 ## Draft a short version for each role
 
-Use the same neutral example and definitions across roles so you can compare replies. Give each question an ID. Ask one thing at a time.
+Write one short section per role. Use a common neutral example and one shared question to compare replies. Then ask each role about evidence only they can supply. Support might describe the customer’s experience while Finance checks whether money moved. If you can swap the headings without changing the questions, revise them.
+
+Give each question an ID. Ask one thing at a time.
 
 Distinguish what happens today, what people want to happen and what limits their choices. Ask for examples of exceptions. Allow “unknown” and “not applicable”.
 

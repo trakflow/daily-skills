@@ -5,7 +5,9 @@ description: "Write or update a feature specification, define requirements or tu
 
 # SPEC
 
-Start with the conversation and available project records. Use the project’s terms. Reuse earlier answers. Separate agreements from proposals, assumptions and open questions. Ask only about decisions that materially affect the outcome and cannot wait.
+Start with the outcome in the latest brief. Use earlier decisions and project terms when they concern that outcome. Derive a title even if the feature has no name or implementation yet. Treat behaviour described in a drafting request as requirements to document.
+
+Draft the agreed scope now. Put assumptions, proposals and unanswered questions in separate sections as needed. Only settled requirements get acceptance criteria. If the empty result is undecided, specify the populated case and leave the empty case open. Ask only about decisions that materially affect the outcome and cannot wait.
 
 ## Describe the change
 

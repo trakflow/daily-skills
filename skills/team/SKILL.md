@@ -17,9 +17,11 @@ Keep investigations read-only. Record what each reviewer examined, what they fou
 
 ## Implement on request
 
-Give each contributor a separate area to change. Assign one owner to each shared resource. Verify prerequisites before starting dependent tasks.
+Give each contributor a separate area to change. Assign one owner to each shared resource and one coordinator to integrate and publish. Define what each prerequisite must deliver. Start independent work while dependencies are pending.
 
-Combine changes in dependency order. Recheck assumptions that may have changed. Verify each contribution and run the acceptance scenario against the combined result.
+Have each contributor return the exact change, checks, remaining risks and any side effects. If a worker stops or times out, inspect saved changes and completed operations before retrying. Confirm the old worker has stopped before reassigning its scope. Preserve completed work and retry only the missing part.
+
+Have the coordinator combine changes one at a time in dependency order. Recheck the current target before each integration. Verify each contribution and rerun the acceptance scenario against the combined result before publishing within the agreed scope.
 
 ## Report
 

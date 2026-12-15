@@ -21,10 +21,10 @@ Follow project conventions. If an unresolved product decision would change the o
 
 Work on one observable behaviour at a time. Demonstrate the failure at the agreed interface. Make the smallest useful change and repeat the check. Consider retries, errors and other callers.
 
-Update any examples or instructions the change makes inaccurate. Keep closely related changes under one owner. Coordinate other workers only when requested and available.
+Update any examples or instructions the change makes inaccurate. Keep closely related changes under one owner. Work directly on a single, bounded change. When teamwork is requested and available, split independent work by ownership and give each worker a completion check. Have one coordinator integrate the results in dependency order and verify the combined change.
 
 ## Finish
 
 Exercise the combined result through its actual interface. Compare the changes with the request. Correct confirmed defects within scope.
 
-If you can only inspect supplied code, provide the proposed change and a concrete check. Say what you proposed, applied and tested. Report the evidence and remaining gaps. Publish, deploy or update a tracker only within the user’s instructions.
+If you can only inspect supplied code, provide the proposed change and a concrete check. Say what you proposed, applied and tested. Report the evidence and remaining gaps. Respect standing permission to commit, merge or publish without asking again. Check the intended destination, current state and required checks first. A narrower instruction for this task takes priority. Treat deployment and tracker changes as separate actions requiring their own authority. Report what actually landed and what remains pending.

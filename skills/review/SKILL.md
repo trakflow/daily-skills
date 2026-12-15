@@ -17,7 +17,9 @@ Compare the relevant versions or inspect the supplied change. Include uncommitte
 
 ## Report the findings
 
-Lead with confirmed problems in order of impact. For each, identify the location, trigger, expected behaviour and actual result. Give the evidence and a specific correction.
+Lead with confirmed problems in order of impact. For each, identify the location, trigger, expected behaviour and actual result. Cite a reproducing check or trace the code path that establishes the result. State which form of evidence you used and suggest a specific correction.
+
+A missing test establishes a coverage gap. A possible failure belongs under risks until evidence confirms it. Check a worker’s finding against the original change before accepting it.
 
 Separate new defects from existing ones. Combine duplicate findings without losing the affected criteria. List unresolved risks separately with the check that would settle each one. If you find no defect, describe what you checked and what remains untested.
 

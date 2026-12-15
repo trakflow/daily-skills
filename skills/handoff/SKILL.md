@@ -9,6 +9,8 @@ description: "Save progress, record a checkpoint, prepare a transfer to another 
 
 At a decision, milestone, change of direction or pause, keep a brief note in the conversation or existing task record. Reuse any decision map. Capture the goal, last verified state, open decision and next action.
 
+Distinguish what you checked directly, what someone reported, and what remains unknown. State the evidence and its limits. A confirmed batch 7 tells you nothing about batches 1 through 6. A timed-out write may have succeeded. Identify how to check its effect before a retry.
+
 For a quick update, give only what changed and what still needs a decision.
 
 ## Prepare a transfer on request

@@ -7,7 +7,9 @@ description: "Break work down into deliverable tasks, draft tickets or create is
 
 ## Group work by outcome
 
-Start with the agreed outcomes. Reuse any existing acceptance IDs. Check for similar tickets before drafting new ones. Without a tracker, use local IDs such as T1 and T2 in the conversation.
+When asked to draft, write the tickets in this reply. Read the behaviour in the current request as the feature to describe. A brief can describe work that has no name, code or tracker yet. Derive a title from the outcome. Leave unrelated earlier topics and project records out of the draft.
+
+Use existing acceptance IDs and check for similar tickets where a relevant tracker is available. Otherwise give each draft a local ID such as T1. Keep undecided cases in a separate list of open questions. Draft the settled work without waiting for answers.
 
 Keep the steps and checks for one user action together. Saving a preference and preserving all other preferences are two checks on one save action. Split the work only when the parts deliver value independently or a specific delivery constraint requires it.
 

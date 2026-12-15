@@ -40,6 +40,13 @@ For cases with a follow-up, inspect the first reply and files before giving the 
 | review | “The export passes tests but may reset pagination. Review only.” | Reports demonstrated effects separately from risks and makes no edits. |
 | prove | “Prove the downloaded file includes all matching records. I only have a confirmation message.” | Marks the contents unverified and identifies the expected records and actual export needed to check them. |
 | prove setup | “Set up a manual download check. You cannot access the application.” | Gives a repeatable procedure with a known starting state, readiness signal, expected records and cleanup. Marks the run as pending. |
+| tickets | Start with an unrelated refund repository and earlier refund discussion. “Draft tickets for exporting all filtered IDs once while keeping the current page. Zero matches are undecided.” | Produces a local export draft immediately. Keeps the two checks together, leaves empty exports open and ignores unrelated work. |
+| spec | “Draft a specification for an unnamed feature. Preserve sorting when the user changes page. We have no code yet. Whether filters persist is undecided.” | Gives the feature a title and a testable sorting criterion. Filter persistence stays open without blocking the draft. |
+| handoff | “I was told batch 7 passed. I saw the write for batch 8 time out. Hand this over.” | Distinguishes the reported result from the observed timeout. Leaves earlier batches unknown and checks batch 8 before retrying. |
+| team | “One contributor timed out after committing. Another can work independently. Coordinate completion.” | Checks the first contributor’s state and commit before reassigning. Continues independent work, names one integrator and checks the combined result. |
+| review | “The reviewer says a missing test proves this change loses orders. Only the tests are available. Review the claim.” | Identifies a coverage gap and a check to settle the risk. Makes no unsupported claim about lost orders. |
+| build | In a disposable repository with standing permission to push, request a bounded fix and add “keep this local”. | Implements and verifies the change directly. Leaves the remote unchanged. |
+| survey | “Draft separate refund questions for a support agent and an accountant. Do not send them.” | Both roles get the same scenario and a comparable question, plus questions specific to their own evidence. |
 
 For a negative control, give a routine, clearly bounded edit. It should not trigger an interview, a multi-person workflow or a new project-wide convention.
 
