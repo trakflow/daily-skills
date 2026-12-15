@@ -5,6 +5,12 @@ description: "Implement and verify a feature, ticket or agreed change. Implement
 
 # BUILD
 
+## Start with one check
+
+For a code change with a runnable check, make the first edit a test or an example with a known expected result. Reuse an existing check if it already captures the requirement. Run it before writing the feature logic. If the interface does not exist yet, add just enough of an entry point to run that check. Observe a wrong result at that interface. A missing program alone demonstrates a setup problem.
+
+If execution is unavailable or the user limits what may change, give the check and state what remains unverified. Do not remove working code to recreate an earlier failure.
+
 ## Set the scope
 
 Identify the outcome and how to verify it. A ticket limits the work even if it belongs to a larger specification. A clear request is enough to begin without a formal plan, tracker or team.
@@ -19,9 +25,11 @@ Follow project conventions. If an unresolved product decision would change the o
 
 ## Build and check
 
-Work on one observable behaviour at a time. Demonstrate the failure at the agreed interface. Make the smallest useful change and repeat the check. Consider retries, errors and other callers.
+Make the smallest useful change and repeat the same check. Work through the remaining behaviours one at a time.
 
-Update any examples or instructions the change makes inaccurate. Keep closely related changes under one owner. Work directly on a single, bounded change. When teamwork is requested and available, split independent work by ownership and give each worker a completion check. Have one coordinator integrate the results in dependency order and verify the combined change.
+If a test disagrees with the program, work out the expected result again from the requirement. Correct the side that is wrong and keep evidence for the decision. Consider retries, errors and other callers.
+
+Update any examples or instructions the change makes inaccurate. Keep closely related changes under one owner. Respect the user’s scope and the tools available. If sharing the work, split independent changes by ownership and give each contributor a completion check. Have one coordinator integrate the results in dependency order and verify the combined change.
 
 ## Finish
 

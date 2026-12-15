@@ -5,11 +5,13 @@ description: "Write a test first, develop one behaviour at a time or check wheth
 
 # TDD
 
+Before implementing the first behaviour, write or select one test and see it fail for the intended reason. Repeat that order for each new behaviour. If implementation already came first, describe the tests as checks of existing code. Do not undo working code to recreate a test-first history.
+
 ## Choose what to observe
 
 Use a public interface where a caller can see the result. Reuse the boundary agreed in the project or plan. If it is new, unclear or changing, explain what the check covers and misses. Confirm the choice.
 
-Work out the expected result independently of the implementation.
+Work out the expected result independently of the implementation. When you change an expected value, show how the requirement leads to the corrected value.
 
 ## Red
 
