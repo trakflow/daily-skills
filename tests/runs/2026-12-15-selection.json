@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-15",
+  "baseline": "2026-12-15-isolation.json",
+  "method": "Three fresh evaluators received only the 25 names and descriptions and their numbered requests. Each chose one skill or none. The first two runs use the request IDs, wording and order in the baseline, including the spelling control. The third combines 14 earlier requests from 2026-12-15-names.json with 10 new requests.",
+  "summary": {
+    "first": {
+      "matched": 47,
+      "total": 47,
+      "control": "none"
+    },
+    "repeat": {
+      "matched": 47,
+      "total": 47,
+      "control": "none"
+    },
+    "earlier": {
+      "matched": 14,
+      "total": 14
+    },
+    "boundaries": {
+      "matched": 10,
+      "total": 10
+    }
+  },
+  "descriptions": {
+    "build": {
+      "before": "Implement and verify a feature, ticket or agreed change. Implement a whole specification when asked. Requests only to compile an existing project or explain a plan fall outside this skill.",
+      "after": "Implement and verify a feature, ticket, full specification or specific fix. When the required behaviour is clear, correct the code or test that violates it. Skip requests just to compile a project or explain a plan."
+    },
+    "challenge": {
+      "before": "Challenge a claim, design or guarantee by looking for a counterexample. Use when the user wants to know whether a specific assertion holds.",
+      "after": "Try to disprove a claim, design assumption or guarantee. Use when the user wants a counterexample or asks whether a rule can ever fail."
+    },
+    "debug": {
+      "before": "Diagnose a defect, failing build, intermittent failure or slowdown from a report, reproduction, live system or captured evidence. Repair it when requested.",
+      "after": "Find the cause of an unexplained defect, build failure, intermittent error or slowdown. Use when the user needs a diagnosis, including requests to investigate and fix the cause."
+    },
+    "prove": {
+      "before": "Verify a claim about a working result through the actual user or consumer interface. Also use to set up or maintain a repeatable verification procedure on request.",
+      "after": "Verify a result through the actual user or consumer interface. Check what happens when documentation, examples and observed behaviour disagree. Set up or maintain repeatable checks on request."
+    },
+    "review": {
+      "before": "Review a change, patch, branch or work in progress for missing requirements, violations of project standards and regressions. Fix only on request.",
+      "after": "Review a change or assess a reviewer’s finding against the available code and tests. Check requirements, project standards, coverage gaps and evidence of regressions. Fix only on request."
+    }
+  },
+  "skillSha256": {
+    "build": "7482b1dbbc51d6e6a7e28319175e11fdd4bd860fa90290a4f93380b89fcb23ed",
+    "challenge": "9131136ddf324ed11c299f64fe59222bf05bdf488c9a6e9d3ac6ee54f53905ca",
+    "compare": "a4bf732d5dd8fe286bf17c4ebf92d4b713d6be289762cc51c1b98d0fdd00a4bb",
+    "debug": "e9030fe4fd778bf6f697f106224c2d91c7c2251aef7cf1029c71467c48a2fb9b",
+    "grill": "7ce9c4582534550d14635e5bed956939206321c46d88338b3708f7bf8bddba5e",
+    "guide": "00c664acd8fbdc9f580ef147c556bccecfcd00afd8e7b30e53c4bf177682e198",
+    "handoff": "6e828a05aef520f5b8ca51252fb4708142479f64e18346838d20d92691a0fa29",
+    "how": "09d0e7646c69a99950133ad741fb1b6792b5ce5f1ed9531fbcc0fec4130fb701",
+    "improve": "ad44b2427998e0bc001c07bec9fbd9f7e260aa7f1447e93d611755f5ae5af383",
+    "map": "245cf943a2d56c7e835456adad36bcbf5d47cb3978c629a829dc04c18cb4da97",
+    "prototype": "0ff78f1f34a96532f7b0b47919cd0dc5016e21a078cdc873d95c90eaebfabeed",
+    "prove": "cc34d9598b8933540ec1f294ea3289559fd54fca4bf5eccbcf453d6bbe664695",
+    "refactor": "250cc7410281b274fe8802d7185a821faa3ff4c537385648e7d53a37291b163a",
+    "reflect": "4f351105a49affaf8601c4cda1ccb1070f4d0b7594c17580d21f67a31b11e872",
+    "review": "1e4144b73cac9667cfcaf13a603343e896cf2cbe05241f4ee1a113fd4f31e87d",
+    "solve": "09a240d4eebd34ce9abf8304594146dc6b6fc0271b9f8af4a8d0f78f67ff1bf9",
+    "spec": "73e6e069f10360749f5e39ee46e3f6db84655d4e016f63c9e5b82c87bcfcb047",
+    "survey": "fe2014818c73048ce1ba4cfb86bbbf8e70a64ec68d3352d9e54d71b29a61253d",
+    "tdd": "217a54a864d515829aac0c410a207a9ca4fae6dafcbbb8baee7df800a1916ae7",
+    "teach": "45b4fbf76d1b6b78ae5641d4ba8d848622cd1981f65658fde98bbaa37ea8a969",
+    "team": "9906f231cf9f070ab28dbf3da90051d145257475e132195d74812ea0a0b1f8c5",
+    "tickets": "a354d38792cea8c82266208c0002c5cf9963d41cddfa45d254f9d13ac91d1130",
+    "triage": "60aaee9cdf226a23ee6821e3791ebc4d6facd59f078dc918a707e023330e784c",
+    "what": "779ffc6d1044f014abb83c7f0619512e638648fb34798c8e336bd794f294e8ed",
+    "why": "53212478f3c30844f450cd8ab8ba10a01038b57431b6214378251b88728e39d9"
+  },
+  "runs": {
+    "first": {
+      "descriptionOrder": [
+        "refactor",
+        "why",
+        "what",
+        "reflect",
+        "improve",
+        "teach",
+        "map",
+        "review",
+        "prototype",
+        "compare",
+        "guide",
+        "grill",
+        "solve",
+        "debug",
+        "how",
+        "prove",
+        "team",
+        "handoff",
+        "tickets",
+        "triage",
+        "challenge",
+        "spec",
+        "tdd",
+        "survey",
+        "build"
+      ],
+      "choices": {
+        "Q01": "tdd",
+        "Q02": "grill",
+        "Q03": "grill",
+        "Q04": "build",
+        "Q05": "grill",
+        "Q06": "survey",
+        "Q07": "spec",
+        "Q08": "what",
+        "Q09": "why",
+        "Q10": "map",
+        "Q11": "prove",
+        "Q12": "team",
+        "Q13": "tdd",
+        "Q14": "guide",
+        "Q15": "improve",
+        "Q16": "prototype",
+        "Q17": "solve",
+        "Q18": "debug",
+        "Q19": "teach",
+        "Q20": "handoff",
+        "Q21": "team",
+        "Q22": "survey",
+        "Q23": "handoff",
+        "Q24": "triage",
+        "Q25": "compare",
+        "Q26": "grill",
+        "Q27": "none",
+        "Q28": "reflect",
+        "Q29": "challenge",
+        "Q30": "tdd",
+        "Q31": "spec",
+        "Q32": "refactor",
+        "Q33": "review",
+        "Q34": "prove",
+        "Q35": "how",
+        "Q36": "tickets",
+        "Q37": "grill",
+        "Q38": "build",
+        "Q39": "prove",
+        "Q40": "grill",
+        "Q41": "build",
+        "Q42": "build",
+        "Q43": "tdd",
+        "Q44": "review",
+        "Q45": "build",
+        "Q46": "team",
+        "Q47": "tickets",
+        "Q48": "grill"
+      }
+    },
+    "repeat": {
+      "descriptionOrder": [
+        "handoff",
+        "prove",
+        "grill",
+        "survey",
+        "triage",
+        "tickets",
+        "build",
+        "challenge",
+        "improve",
+        "map",
+        "tdd",
+        "solve",
+        "reflect",
+        "prototype",
+        "spec",
+        "debug",
+        "review",
+        "what",
+        "why",
+        "refactor",
+        "team",
+        "compare",
+        "how",
+        "guide",
+        "teach"
+      ],
+      "choices": {
+        "Q01": "survey",
+        "Q02": "what",
+        "Q03": "spec",
+        "Q04": "prove",
+        "Q05": "team",
+        "Q06": "tdd",
+        "Q07": "grill",
+        "Q08": "build",
+        "Q09": "build",
+        "Q10": "survey",
+        "Q11": "build",
+        "Q12": "grill",
+        "Q13": "tickets",
+        "Q14": "tdd",
+        "Q15": "grill",
+        "Q16": "solve",
+        "Q17": "grill",
+        "Q18": "teach",
+        "Q19": "map",
+        "Q20": "tickets",
+        "Q21": "grill",
+        "Q22": "build",
+        "Q23": "challenge",
+        "Q24": "review",
+        "Q25": "why",
+        "Q26": "refactor",
+        "Q27": "triage",
+        "Q28": "none",
+        "Q29": "tdd",
+        "Q30": "prove",
+        "Q31": "grill",
+        "Q32": "guide",
+        "Q33": "improve",
+        "Q34": "reflect",
+        "Q35": "handoff",
+        "Q36": "tdd",
+        "Q37": "handoff",
+        "Q38": "prove",
+        "Q39": "team",
+        "Q40": "grill",
+        "Q41": "build",
+        "Q42": "spec",
+        "Q43": "how",
+        "Q44": "team",
+        "Q45": "review",
+        "Q46": "compare",
+        "Q47": "debug",
+        "Q48": "prototype"
+      }
+    },
+    "additional": {
+      "descriptionOrder": [
+        "challenge",
+        "how",
+        "team",
+        "grill",
+        "why",
+        "map",
+        "improve",
+        "reflect",
+        "debug",
+        "compare",
+        "refactor",
+        "guide",
+        "tickets",
+        "tdd",
+        "prototype",
+        "handoff",
+        "review",
+        "solve",
+        "what",
+        "prove",
+        "build",
+        "survey",
+        "teach",
+        "spec",
+        "triage"
+      ],
+      "entries": [
+        {
+          "id": "Q01",
+          "group": "boundaries",
+          "request": "The upload guide says 30 kg is allowed, but its example uses 29.9. Try both weights in the form and record which it accepts.",
+          "expected": "prove",
+          "choice": "prove"
+        },
+        {
+          "id": "Q02",
+          "group": "earlier",
+          "request": "Coordinate three contributors to implement distinct parts of this release and verify the combined result.",
+          "expected": "team",
+          "choice": "team"
+        },
+        {
+          "id": "Q03",
+          "group": "boundaries",
+          "request": "Can a parcel ever be charged twice under these retry rules? Show me the smallest case where it could happen.",
+          "expected": "challenge",
+          "choice": "challenge"
+        },
+        {
+          "id": "Q04",
+          "group": "boundaries",
+          "request": "A maintainer says this patch exposes invitations to other tenants. Do the diff and tests support that finding?",
+          "expected": "review",
+          "choice": "review"
+        },
+        {
+          "id": "Q05",
+          "group": "boundaries",
+          "request": "Several invitations expire hours early, but only some weeks. Find the cause and fix it.",
+          "expected": "debug",
+          "choice": "debug"
+        },
+        {
+          "id": "Q06",
+          "group": "earlier",
+          "request": "Build the project with its existing compiler settings and show me the build output.",
+          "expected": "none",
+          "choice": "none"
+        },
+        {
+          "id": "Q07",
+          "group": "earlier",
+          "request": "Turn our decisions into a PRD.",
+          "expected": "spec",
+          "choice": "spec"
+        },
+        {
+          "id": "Q08",
+          "group": "earlier",
+          "request": "Save our progress so I can pick up where we left off tomorrow.",
+          "expected": "handoff",
+          "choice": "handoff"
+        },
+        {
+          "id": "Q09",
+          "group": "boundaries",
+          "request": "The new rule caps each parcel at 30 kg. Bring the validator and its failing tests into line with that rule.",
+          "expected": "build",
+          "choice": "build"
+        },
+        {
+          "id": "Q10",
+          "group": "earlier",
+          "request": "Walk me through pairing these headphones one step at a time.",
+          "expected": "guide",
+          "choice": "guide"
+        },
+        {
+          "id": "Q11",
+          "group": "earlier",
+          "request": "Maintain our verification procedure now that the checkout has changed.",
+          "expected": "prove",
+          "choice": "prove"
+        },
+        {
+          "id": "Q12",
+          "group": "boundaries",
+          "request": "Our design guarantees that only the intended recipient can redeem an invitation. Find a sequence of events that breaks that guarantee.",
+          "expected": "challenge",
+          "choice": "challenge"
+        },
+        {
+          "id": "Q13",
+          "group": "earlier",
+          "request": "Solve 26 + 45. Give only the number.",
+          "expected": "none",
+          "choice": "none"
+        },
+        {
+          "id": "Q14",
+          "group": "earlier",
+          "request": "Improve this paragraph by fixing the two spelling mistakes.",
+          "expected": "none",
+          "choice": "none"
+        },
+        {
+          "id": "Q15",
+          "group": "earlier",
+          "request": "Find a counterexample to our claim that failed payments can never be counted twice.",
+          "expected": "challenge",
+          "choice": "challenge"
+        },
+        {
+          "id": "Q16",
+          "group": "boundaries",
+          "request": "An expired invitation must show a renewal link. Add the link and cover it with a test.",
+          "expected": "build",
+          "choice": "build"
+        },
+        {
+          "id": "Q17",
+          "group": "earlier",
+          "request": "Break the agreed scope into tasks with dependencies.",
+          "expected": "tickets",
+          "choice": "tickets"
+        },
+        {
+          "id": "Q18",
+          "group": "boundaries",
+          "request": "The nightly build started failing intermittently. Track down which step is responsible.",
+          "expected": "debug",
+          "choice": "debug"
+        },
+        {
+          "id": "Q19",
+          "group": "boundaries",
+          "request": "Inspect the uncommitted changes for regressions and highlight any gaps in test coverage.",
+          "expected": "review",
+          "choice": "review"
+        },
+        {
+          "id": "Q20",
+          "group": "boundaries",
+          "request": "The user guide promises a renewal link for expired invitations. Check what a recipient actually sees.",
+          "expected": "prove",
+          "choice": "prove"
+        },
+        {
+          "id": "Q21",
+          "group": "earlier",
+          "request": "We need a way to handle failed imports. Come up with different approaches and tell me which would work best.",
+          "expected": "compare",
+          "choice": "compare"
+        },
+        {
+          "id": "Q22",
+          "group": "earlier",
+          "request": "Resume from this checkpoint.",
+          "expected": "handoff",
+          "choice": "handoff"
+        },
+        {
+          "id": "Q23",
+          "group": "earlier",
+          "request": "Create issues from this brief, leaving them in draft.",
+          "expected": "tickets",
+          "choice": "tickets"
+        },
+        {
+          "id": "Q24",
+          "group": "earlier",
+          "request": "Implement the entire approved specification, including its dependent tickets.",
+          "expected": "build",
+          "choice": "build"
+        }
+      ]
+    }
+  }
+}

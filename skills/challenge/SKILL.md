@@ -1,6 +1,6 @@
 ---
 name: challenge
-description: "Challenge a claim, design or guarantee by looking for a counterexample. Use when the user wants to know whether a specific assertion holds."
+description: "Try to disprove a claim, design assumption or guarantee. Use when the user wants a counterexample or asks whether a rule can ever fail."
 ---
 
 # CHALLENGE

@@ -1,13 +1,15 @@
 ---
 name: build
-description: "Implement and verify a feature, ticket or agreed change. Implement a whole specification when asked. Requests only to compile an existing project or explain a plan fall outside this skill."
+description: "Implement and verify a feature, ticket, full specification or specific fix. When the required behaviour is clear, correct the code or test that violates it. Skip requests just to compile a project or explain a plan."
 ---
 
 # BUILD
 
 ## Start with one check
 
-For a code change with a runnable check, make the first edit a test or an example with a known expected result. Reuse an existing check if it already captures the requirement. Run it before writing the feature logic. If the interface does not exist yet, add just enough of an entry point to run that check. Observe a wrong result at that interface. A missing program alone demonstrates a setup problem.
+For a code change with a runnable check, make the first edit a test or an example with a known expected result. Reuse an existing check if it already captures the requirement. Run it before writing the feature logic. If the interface does not exist yet, add just enough of an entry point to run that check. Confirm the failure shows a wrong result at that interface. A missing program alone demonstrates a setup problem.
+
+If the check already passes, confirm it exercises the requested behaviour. If it misses the requirement, strengthen the check and run it again. If the behaviour is already correct, leave the working code alone, report what you verified and continue with any remaining work.
 
 If execution is unavailable or the user limits what may change, give the check and state what remains unverified. Do not remove working code to recreate an earlier failure.
 

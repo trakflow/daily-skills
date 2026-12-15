@@ -1,6 +1,6 @@
 ---
 name: review
-description: "Review a change, patch, branch or work in progress for missing requirements, violations of project standards and regressions. Fix only on request."
+description: "Review a change or assess a reviewer’s finding against the available code and tests. Check requirements, project standards, coverage gaps and evidence of regressions. Fix only on request."
 ---
 
 # REVIEW

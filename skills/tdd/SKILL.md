@@ -17,9 +17,9 @@ Work out the expected result independently of the implementation. When you chang
 
 Start with one small test for a specific behaviour. Use an existing test if it expresses the requirement.
 
-1. Check that the program exists and can run. If the entry point is missing, create a minimal runnable skeleton within the allowed scope. Leave the behaviour unimplemented.
-2. Run the test against that working entry point. Inspect the failure, including any child process error. A missing file, failed import or broken fixture is a setup failure. Repair the setup and run the test again before implementing the behaviour.
-3. Establish red with the actual and expected values for the requested behaviour. For example, a command that starts and returns the wrong output exercises the output check. A command that never starts cannot demonstrate that failure.
+1. Run the test and inspect the failure, including any child process error. Did the test reach the behaviour it claims to check?
+2. If a missing prerequisite prevented the check, repair the setup and rerun it. For example, a missing executable tells you nothing about how the command validates input. If needed and within scope, add a runnable entry point that leaves the behaviour unimplemented.
+3. Establish red by comparing the observed result with the requirement. A command that exits successfully but leaves its required output file missing has failed the output check. A failed import can also be the behaviour under test when callers must be able to import a public name.
 
 If the test already passes, find out why. Check that it exercises the intended behaviour. If the product already meets the requirement, leave it alone. Keep valid expectations intact. To check the test itself, try a deliberately incorrect result in isolation.
 

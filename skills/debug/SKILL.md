@@ -1,6 +1,6 @@
 ---
 name: debug
-description: "Diagnose a defect, failing build, intermittent failure or slowdown from a report, reproduction, live system or captured evidence. Repair it when requested."
+description: "Find the cause of an unexplained defect, build failure, intermittent error or slowdown. Use when the user needs a diagnosis, including requests to investigate and fix the cause."
 ---
 
 # DEBUG

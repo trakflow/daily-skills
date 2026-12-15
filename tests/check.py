@@ -10,6 +10,38 @@ guide team solve improve reflect handoff triage spec tickets build
 debug tdd refactor review prove
 """.split())
 
+# Each case ID is the skill name followed by a stable scenario name.
+# Keep the mode explicit so a docs or setup case cannot silently lose it.
+SCENARIOS = {
+    "what": "plain",
+    "why": "origin",
+    "how": "retry",
+    "teach": "practice",
+    "grill": "refunds bulletin workshop cancellation",
+    "grill with docs": "parcel glossary adr",
+    "map": "dependency",
+    "survey": "roles shared-scenario",
+    "prototype": "offline",
+    "compare": "flows",
+    "challenge": "duplicate",
+    "guide": "setup",
+    "team": "review substitute timeout",
+    "solve": "ledgers",
+    "improve": "latency",
+    "reflect": "incident",
+    "handoff": "import timeout",
+    "triage": "readiness",
+    "spec": "export unnamed",
+    "tickets": "export unrelated",
+    "build": "ticket seats rounding local existing",
+    "debug": "receipts",
+    "tdd": "pages history executable output",
+    "refactor": "rounding",
+    "review": "pagination coverage",
+    "prove": "contents empty",
+    "prove setup": "manual",
+}
+
 
 def read(path):
     return path.read_text(encoding="utf-8-sig")
@@ -64,14 +96,40 @@ def check_skill(path):
             raise ValueError(f"Check possible dependency at {path}:{line}: {match[0]}")
 
 
+def check_cases(text):
+    expected = {
+        f"{mode.split()[0]}-{scenario}": mode
+        for mode, scenarios in SCENARIOS.items()
+        for scenario in scenarios.split()
+    }
+    if set(expected.values()) != EXPECTED | {"grill with docs", "prove setup"}:
+        raise ValueError("Check behaviour scenarios against the catalogue")
+    seen = set()
+    for number, line in enumerate(text.splitlines(), 1):
+        line = line.strip()
+        if not line.startswith("|") or line.startswith(("| ID |", "|---")):
+            continue
+        cells = [cell.strip() for cell in line[1:-1].split("|")]
+        if not line.endswith("|") or len(cells) != 4 or not all(cells):
+            raise ValueError(f"Malformed behaviour case on line {number}")
+        case_id, mode, _, _ = cells
+        if case_id in seen:
+            raise ValueError(f"Duplicate behaviour case: {case_id}")
+        if case_id not in expected or expected[case_id] != mode:
+            raise ValueError(f"Unexpected behaviour case or mode: {case_id} ({mode})")
+        seen.add(case_id)
+    missing = expected.keys() - seen
+    if missing:
+        raise ValueError(f"Missing behaviour cases: {', '.join(sorted(missing))}")
+    return seen
+
+
 def check():
     check_plugin()
     folders = {p.name for p in (ROOT / "skills").iterdir()}
     if folders != EXPECTED:
         raise ValueError(f"Unexpected or missing skills: {sorted(folders ^ EXPECTED)}")
-    cases = re.findall(r"^\| ([a-z -]+) \|", read(ROOT / "tests/cases.md"), re.M)
-    if set(cases) != EXPECTED | {"grill with docs", "prove setup"}:
-        raise ValueError("Check behaviour prompts against the catalogue")
+    cases = check_cases(read(ROOT / "tests/cases.md"))
     for name in sorted(EXPECTED):
         path = ROOT / "skills" / name / "SKILL.md"
         if set(path.parent.iterdir()) != {path}:

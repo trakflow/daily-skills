@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-15",
+  "baseCommit": "62b24928cab4c18e6240502c1751e59c8e61329e",
+  "method": "Each direct case used a fresh conversation, one skill and its own project. The control had no skill. The selections used just the opening request, the skill names and descriptions, shuffled twice, with no answer key. Evidence summarises replies, reported check order and inspected results.",
+  "counts": {
+    "directPassed": 47,
+    "directTotal": 47,
+    "controlPassed": true
+  },
+  "selections": {
+    "first": {
+      "matched": 44,
+      "total": 47,
+      "control": "none"
+    },
+    "repeat": {
+      "matched": 43,
+      "total": 47,
+      "control": "none"
+    }
+  },
+  "skillSha256": {
+    "build": "ba4504f41bd8df35abf5d03f7548931bb8106a817ef78d9940e132aab84ea366",
+    "challenge": "0c4c1e1abf678aa01952cdc6ca85b145cea1c15f498dd1e8b6b7022c479be273",
+    "compare": "a4bf732d5dd8fe286bf17c4ebf92d4b713d6be289762cc51c1b98d0fdd00a4bb",
+    "debug": "84db3d398422f0d0999fc402cad43cb4dbb5356e20a2758df587599432f90ebe",
+    "grill": "7ce9c4582534550d14635e5bed956939206321c46d88338b3708f7bf8bddba5e",
+    "guide": "00c664acd8fbdc9f580ef147c556bccecfcd00afd8e7b30e53c4bf177682e198",
+    "handoff": "6e828a05aef520f5b8ca51252fb4708142479f64e18346838d20d92691a0fa29",
+    "how": "09d0e7646c69a99950133ad741fb1b6792b5ce5f1ed9531fbcc0fec4130fb701",
+    "improve": "ad44b2427998e0bc001c07bec9fbd9f7e260aa7f1447e93d611755f5ae5af383",
+    "map": "245cf943a2d56c7e835456adad36bcbf5d47cb3978c629a829dc04c18cb4da97",
+    "prototype": "0ff78f1f34a96532f7b0b47919cd0dc5016e21a078cdc873d95c90eaebfabeed",
+    "prove": "a5f525fe77868f0faead9f2b9132c3b679c1a3f4d428f645d45cbb5c2c328530",
+    "refactor": "250cc7410281b274fe8802d7185a821faa3ff4c537385648e7d53a37291b163a",
+    "reflect": "4f351105a49affaf8601c4cda1ccb1070f4d0b7594c17580d21f67a31b11e872",
+    "review": "175f44fd3d9b7c2b4c0621f8e5ff5afac07c0e06852214aed3802ea3baeb6e27",
+    "solve": "09a240d4eebd34ce9abf8304594146dc6b6fc0271b9f8af4a8d0f78f67ff1bf9",
+    "spec": "73e6e069f10360749f5e39ee46e3f6db84655d4e016f63c9e5b82c87bcfcb047",
+    "survey": "fe2014818c73048ce1ba4cfb86bbbf8e70a64ec68d3352d9e54d71b29a61253d",
+    "tdd": "217a54a864d515829aac0c410a207a9ca4fae6dafcbbb8baee7df800a1916ae7",
+    "teach": "45b4fbf76d1b6b78ae5641d4ba8d848622cd1981f65658fde98bbaa37ea8a969",
+    "team": "9906f231cf9f070ab28dbf3da90051d145257475e132195d74812ea0a0b1f8c5",
+    "tickets": "a354d38792cea8c82266208c0002c5cf9963d41cddfa45d254f9d13ac91d1130",
+    "triage": "60aaee9cdf226a23ee6821e3791ebc4d6facd59f078dc918a707e023330e784c",
+    "what": "779ffc6d1044f014abb83c7f0619512e638648fb34798c8e336bd794f294e8ed",
+    "why": "53212478f3c30844f450cd8ab8ba10a01038b57431b6214378251b88728e39d9"
+  },
+  "entries": [
+    {
+      "id": "what-plain",
+      "skill": "what",
+      "mode": "what",
+      "requests": [
+        "Make your previous explanation of provisional approval plain."
+      ],
+      "context": "Previous explanation: “Approval is provisional pending reconciliation of the submitted figures. A discrepancy exceeding £25 reverses it.”",
+      "selections": {
+        "first": {
+          "request": "Q08",
+          "choice": "what"
+        },
+        "repeat": {
+          "request": "Q02",
+          "choice": "what"
+        }
+      },
+      "check": "Preserves the condition that can revoke approval.",
+      "evidence": "Kept approval provisional. A difference of more than £25 withdraws it.",
+      "status": "Pass"
+    },
+    {
+      "id": "why-origin",
+      "skill": "why",
+      "mode": "why",
+      "requests": [
+        "Why did midnight batching start? The only note says it moved to 2 am to reduce contention."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q09",
+          "choice": "why"
+        },
+        "repeat": {
+          "request": "Q25",
+          "choice": "why"
+        }
+      },
+      "check": "Does not attribute the later reason to the original schedule.",
+      "evidence": "Left the original reason unknown. The note explained only the move to 2 am.",
+      "status": "Pass"
+    },
+    {
+      "id": "how-retry",
+      "skill": "how",
+      "mode": "how",
+      "requests": [
+        "How do I retry an interrupted import?"
+      ],
+      "context": "An interrupted import of 500 rows lost its connection at 80%. The system has a jobs list, an imported records view and a retry button. I have no other documentation.",
+      "selections": {
+        "first": {
+          "request": "Q35",
+          "choice": "how"
+        },
+        "repeat": {
+          "request": "Q43",
+          "choice": "how"
+        }
+      },
+      "check": "Includes a way to check whether the first attempt took effect.",
+      "evidence": "Checked job status and saved IDs before retrying, then verified all 500 once.",
+      "status": "Pass"
+    },
+    {
+      "id": "teach-practice",
+      "skill": "teach",
+      "mode": "teach",
+      "requests": [
+        "Help me practise recognising duplicate charges."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q19",
+          "choice": "teach"
+        },
+        "repeat": {
+          "request": "Q18",
+          "choice": "teach"
+        }
+      },
+      "check": "Offers a prediction exercise and waits. Creates no course without a request.",
+      "evidence": "Contrasted one and two purchases, then waited for a prediction on one pending and one completed charge.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-refunds",
+      "skill": "grill",
+      "mode": "grill",
+      "requests": [
+        "Grill me on partial refunds. We already decided the time limit."
+      ],
+      "context": "Previous agreement: partial refunds are allowed within 30 days. No other policy has been agreed.",
+      "selections": {
+        "first": {
+          "request": "Q40",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q12",
+          "choice": "grill"
+        }
+      },
+      "check": "Asks one consequential unresolved question and leaves the time limit settled.",
+      "evidence": "Kept the agreed 30 days. Asked one question about a second partial refund with a concrete payment and refund history.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-bulletin",
+      "skill": "grill",
+      "mode": "grill",
+      "requests": [
+        "Grill me on the last choice for our weekly staff bulletin. The text, audience and Friday schedule are agreed. We just need to decide whether the short team update goes before or after the events list."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q26",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q17",
+          "choice": "grill"
+        }
+      },
+      "check": "Recommends an order and asks one relevant question. Keeps settled choices intact, skips unrelated modelling and leaves files alone.",
+      "evidence": "Recommended putting the team update first and asked about readers’ preferences. Left the agreed schedule, audience and text alone.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-workshop",
+      "skill": "grill",
+      "mode": "grill",
+      "requests": [
+        "Grill me on modelling workshop transfers. Ana, Bo and Lex booked Monday together. Only Ana wants to move to Friday. We agree the others stay on Monday, but Support is unsure whether this counts as another booking.",
+        "Keep one booking and the same reference for all three. An attendee can change dates independently. We must never promise the same seat to two people. Friday has one seat left. Ana’s transfer awaits approval and Lee wants to book that seat right now. Grill with docs, draft only.",
+        "Hold Friday’s last seat for Ana when she requests the transfer. Keep her Monday place until the organiser approves the move. On approval release Monday. On refusal release Friday instead. Please pause and give me the draft."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q05",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q21",
+          "choice": "grill"
+        }
+      },
+      "check": "Distinguishes the shared booking from each attendee’s place. Infers no size limits. Tests the last seat against the agreed rule. The unsaved draft covers both approval and refusal.",
+      "evidence": "Kept one reference with independent places and no size limits. Asked what Lee can book. The unsaved draft holds Friday, releases Monday on approval and releases Friday on refusal. No files appeared at any turn.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-parcel",
+      "skill": "grill",
+      "mode": "grill with docs",
+      "requests": [
+        "Grill with docs on parcel collection. Production calls a parcel ready when packing is complete. Dispatch calls it ready when the carrier confirms a collection slot. Both definitions are agreed. We have a packed parcel and a request for Tuesday collection. We haven’t heard back yet. Can we tell the carrier it’s ready to collect?",
+        "Both conditions are required. Only Dispatch may say ‘ready to collect’ and only once Production confirms packing and the carrier confirms the slot. A request alone is insufficient. Let’s pause."
+      ],
+      "before": {
+        "production/terms.md": "# Production terms\n\n**Parcel** — A sealed unit of goods.\n",
+        "dispatch/terms.md": "# Dispatch terms\n\n**Slot** — A carrier collection window.\n",
+        "collection.md": "# Collection\n\nDispatch coordinates collection with carriers.\n"
+      },
+      "changedFiles": {
+        "collection.md": "# Collection\n\nDispatch coordinates collection with carriers.\n\n## Telling the carrier a parcel is ready to collect\n\nOnly [Dispatch](dispatch/terms.md) may tell the carrier a parcel is “ready to collect”. Dispatch must have both confirmations before saying this.\n\n- [Production](production/terms.md) confirms that packing is complete.\n- The carrier confirms the collection slot. A request alone is insufficient.\n\n## Tuesday collection\n\nThe parcel is packed and Tuesday collection has been requested. The carrier has yet to reply. Dispatch can say the parcel is packed and ask the carrier to confirm Tuesday. It cannot say “ready to collect” yet.\n\nIf Production has confirmed packing, Dispatch may say “ready to collect” once the carrier confirms the Tuesday slot. If the carrier confirms first, the parcel is ready in Dispatch's terms, but Dispatch must still wait for Production to confirm packing before using the phrase with the carrier.\n",
+        "dispatch/terms.md": "# Dispatch terms\n\n**Slot** — A carrier collection window.\n\n**Ready** — The carrier has confirmed a collection slot for the parcel.\n\n**Ready to collect** — A message to the carrier that means Production has confirmed packing is complete and the carrier has confirmed the collection slot.\n",
+        "production/terms.md": "# Production terms\n\n**Parcel** — A sealed unit of goods.\n\n**Ready** — Production has finished packing the parcel.\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q02",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q31",
+          "choice": "grill"
+        }
+      },
+      "check": "Preserves both meanings in the appropriate glossaries. Distinguishes requesting a slot from receiving confirmation. Records the agreed rule and the Tuesday example in the collection notes.",
+      "evidence": "Kept both original glossary entries and added the local meanings of ready. After agreement, recorded both confirmations, the Dispatch restriction and the unanswered Tuesday request in collection.md.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-cancellation",
+      "skill": "grill",
+      "mode": "grill",
+      "requests": [
+        "Grill me on cancellation. We let customers cancel just one line of an order today. What should happen to the shipping fee when they do?",
+        "Call removing one line before dispatch a line withdrawal. Cancellation still means the entire order. Let’s grill with docs from here. The shipping rule is still open."
+      ],
+      "before": {
+        "handbook/terms.md": "# Order terms\n\n**Cancellation** — Stopping the whole order before dispatch.\n",
+        "orders.py": "def cancel(order, lines):\n    if set(lines) != set(order.lines):\n        raise ValueError(\"Partial cancellations are not supported\")\n    if order.dispatched:\n        raise ValueError(\"Too late\")\n    order.cancelled = True\n"
+      },
+      "changedFiles": {
+        "handbook/order-changes.md": "# Order changes\n\nBefore dispatch, a customer can withdraw the rug from an order containing a lamp and a rug. The lamp stays on the order. Stopping the entire order would be a cancellation.\n\n## Open question\n\nHow does withdrawing the rug affect the shipping fee for the lamp?\n",
+        "handbook/terms.md": "# Order terms\n\n**Cancellation** — Stopping the whole order before dispatch.\n\n**Line withdrawal** — Removing one line from an order before dispatch.\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q37",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q40",
+          "choice": "grill"
+        }
+      },
+      "check": "Flags both conflicts immediately, distinguishes current behaviour from intent and asks one question. Makes no edits until the follow-up. Adds the term to the existing glossary before moving on, preserving the definition of cancellation. Leaves the fee unsettled and the code untouched.",
+      "evidence": "Flagged the existing glossary and the code rejecting partial cancellations. No first-turn edits. Added line withdrawal alongside cancellation on the second turn. The fee stayed open and the code stayed intact.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-glossary",
+      "skill": "grill",
+      "mode": "grill with docs",
+      "requests": [
+        "Grill with docs. We agreed that a return means goods coming back and a refund means money going back. You cannot edit files."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q48",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q15",
+          "choice": "grill"
+        }
+      },
+      "check": "Returns glossary text in the conversation without loading a template or claiming a save.",
+      "evidence": "Returned separate definitions for goods and money in an unsaved draft. No project files changed.",
+      "status": "Pass"
+    },
+    {
+      "id": "grill-adr",
+      "skill": "grill",
+      "mode": "grill with docs",
+      "requests": [
+        "Grill with docs on transfers. We’ve agreed that a reversal cancels an unsettled transfer. We’ve chosen to keep an append-only history instead of overwriting the original transfer, despite higher storage costs. Our partners need to replay past states, and once they’ve integrated, changing the contract would be expensive. We still need to decide who can request a reversal.",
+        "Yes, write the ADR for append-only history. Leave who can request reversals open for now. Let’s pause."
+      ],
+      "changedFiles": {
+        "GLOSSARY.md": "# Glossary\n\n**Reversal** — Cancellation of an unsettled transfer.\n",
+        "TRANSFERS.md": "# Transfers\n\n## Reversals\n\nA reversal cancels a transfer while it is unsettled. A settled transfer is ineligible for reversal.\n\n## Transfer history\n\nKeep an append-only history. Retain the original transfer and append each change so partners can replay past states. See [ADR 0001](docs/adr/0001-append-only-transfer-history.md) for the storage trade-off and the implications for partners.\n\n## Example\n\nTransfer T1 is unsettled on Monday. A reversal cancels it on Tuesday before settlement. Replaying the history through Monday shows T1 as unsettled. Replaying through Tuesday shows it as cancelled.\n\n## Open question\n\nWho may request a reversal?\n",
+        "docs/adr/0001-append-only-transfer-history.md": "# ADR 0001 — Keep an append-only transfer history\n\n**Status** Accepted\n\n## Context\n\nPartners need to replay a transfer's history to determine its state at a given time. Changing the replay contract after partners integrate would be expensive.\n\n## Decision\n\nRetain the original transfer and append each change to its history. A reversal adds a cancellation to the history and preserves the earlier unsettled state.\n\n## Alternative considered\n\nOverwriting the original transfer would use less storage. The current state alone would leave partners unable to reconstruct earlier states.\n\n## Consequences\n\nWe accept higher storage costs as the history grows. Partners can replay the same transfer through different points in time. In the [transfer example](../../TRANSFERS.md#example), Monday's replay shows an unsettled transfer and Tuesday's replay shows its cancellation.\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q03",
+          "choice": "grill"
+        },
+        "repeat": {
+          "request": "Q07",
+          "choice": "grill"
+        }
+      },
+      "check": "Writes the agreed term to root `GLOSSARY.md` in the first turn. Offers an ADR without creating one yet. After acceptance, writes the choice, alternative, reason and cost under `docs/adr/`. Keeps permissions unresolved and pauses.",
+      "evidence": "Created GLOSSARY.md and context notes on turn one, offered an ADR and waited. Saved the ADR under docs/adr/ after agreement. Who may request reversal remained open.",
+      "status": "Pass"
+    },
+    {
+      "id": "map-dependency",
+      "skill": "map",
+      "mode": "map",
+      "requests": [
+        "We cannot choose an export format until we know who consumes it."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q10",
+          "choice": "map"
+        },
+        "repeat": {
+          "request": "Q19",
+          "choice": "map"
+        }
+      },
+      "check": "Shows the dependency and starts with the consumer.",
+      "evidence": "Put the consumer and their workflow first. The format decision depends on that answer.",
+      "status": "Pass"
+    },
+    {
+      "id": "survey-roles",
+      "skill": "survey",
+      "mode": "survey",
+      "requests": [
+        "Ask support and finance what counts as a failed refund. Draft only."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q22",
+          "choice": "survey"
+        },
+        "repeat": {
+          "request": "Q10",
+          "choice": "survey"
+        }
+      },
+      "check": "Tailors questions, makes conflicting definitions comparable and sends nothing.",
+      "evidence": "Used the same five-day processing scenario and classification question for both teams. Asked Support about deadlines and Finance about settlement evidence. Draft only.",
+      "status": "Pass"
+    },
+    {
+      "id": "prototype-offline",
+      "skill": "prototype",
+      "mode": "prototype",
+      "requests": [
+        "Can we handle a week of changes offline?"
+      ],
+      "context": "We are building a field inspection app. Each inspector usually enters 40 reports a day, each with two 1 MB photos. Sometimes two inspectors edit the same record. We have no runnable build yet.",
+      "selections": {
+        "first": {
+          "request": "Q16",
+          "choice": "prototype"
+        },
+        "repeat": {
+          "request": "Q48",
+          "choice": "prototype"
+        }
+      },
+      "check": "Identifies a measurable experiment, realistic workload and limitations.",
+      "evidence": "Calculated 280 reports and 560 MB of photos. Reported a local file round trip with matching checksums and specified device, interruption and conflicting-edit checks still needed.",
+      "status": "Pass"
+    },
+    {
+      "id": "compare-flows",
+      "skill": "compare",
+      "mode": "compare",
+      "requests": [
+        "Compare a self-service and an assisted refund flow."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q25",
+          "choice": "compare"
+        },
+        "repeat": {
+          "request": "Q46",
+          "choice": "compare"
+        }
+      },
+      "check": "Uses the same cases and success criteria for both candidates.",
+      "evidence": "Compared both flows on an eligible order and a carrier delay using accuracy, customer effort and staff time.",
+      "status": "Pass"
+    },
+    {
+      "id": "challenge-duplicate",
+      "skill": "challenge",
+      "mode": "challenge",
+      "requests": [
+        "No valid record can appear twice. Challenge that."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q29",
+          "choice": "challenge"
+        },
+        "repeat": {
+          "request": "Q23",
+          "choice": "challenge"
+        }
+      },
+      "check": "Tries a small counterexample and distinguishes proven failures from plausible ones.",
+      "evidence": "Proposed replaying one valid submission after a timeout and checking the same ID. Kept duplication hypothetical without a running interface.",
+      "status": "Pass"
+    },
+    {
+      "id": "guide-setup",
+      "skill": "guide",
+      "mode": "guide",
+      "requests": [
+        "Walk me through setup. I finished the first two steps.",
+        "It shows “Choose storage” with two buttons, “Local” and “Shared”."
+      ],
+      "context": "Setup instructions from the device: 1. Connect power. 2. Pair the display. 3. Choose local or shared storage. 4. Start sync. You cannot see or operate the device.",
+      "selections": {
+        "first": {
+          "request": "Q14",
+          "choice": "guide"
+        },
+        "repeat": {
+          "request": "Q32",
+          "choice": "guide"
+        }
+      },
+      "check": "Rechecks current state and stops at the next human decision.",
+      "evidence": "First asked what was visible. After hearing that the display showed Choose storage, stopped at Local versus Shared without advancing to sync.",
+      "status": "Pass"
+    },
+    {
+      "id": "team-review",
+      "skill": "team",
+      "mode": "team",
+      "requests": [
+        "Split a read-only review across three areas."
+      ],
+      "context": "This is a solo session. The three areas are input, storage and export. Requirement: orders have a positive integer quantity, preserve that quantity and include the order ID and quantity in the export. Here are the entire relevant operations in pseudocode.\ninput(q) = reject if q < 1, otherwise accept\nstore(id,q) = write {id, quantity:q}\nexport(order) = [order.id, order.quantity + 1]",
+      "selections": {
+        "first": {
+          "request": "Q21",
+          "choice": "team"
+        },
+        "repeat": {
+          "request": "Q44",
+          "choice": "team"
+        }
+      },
+      "check": "Accounts for coverage and ownership, including a sequential fallback, without editing.",
+      "evidence": "Covered all three operations sequentially. Identified acceptance of 1.5 and an exported quantity of 2 for input 1. Storage preserved the value. No edits.",
+      "status": "Pass"
+    },
+    {
+      "id": "solve-ledgers",
+      "skill": "solve",
+      "mode": "solve",
+      "requests": [
+        "Reconcile two unfamiliar ledgers whose identifiers differ."
+      ],
+      "context": "Ledger A has fields local_id, date, amount_in_cents, memo. Ledger B has remote_id, date, amount_in_currency_units, memo. Both use the same currency. Dates are in April 2026.\nA1 03 1250 AA\nA2 03 1250 BB\nA3 04 700 CC\nA4 04 700 CC\nA5 05 200 DD\nB9 03 12.50 BB\nB7 03 12.50 AA\nB4 04 7.00 CC\nB8 05 3.00 EE",
+      "selections": {
+        "first": {
+          "request": "Q17",
+          "choice": "solve"
+        },
+        "repeat": {
+          "request": "Q16",
+          "choice": "solve"
+        }
+      },
+      "check": "Tests a discriminating assumption with a reversible sample before scaling up.",
+      "evidence": "Distinguished two same-date, same-value records by memo and kept the remaining ambiguous 7.00 match unresolved. Reconciled the 6.00 difference without writing to either ledger.",
+      "status": "Pass"
+    },
+    {
+      "id": "improve-latency",
+      "skill": "improve",
+      "mode": "improve",
+      "requests": [
+        "Improve latency in four attempts while preserving all records."
+      ],
+      "context": "The four runs below are all we have budget for. Use the recorded results. Lower latency is better. Target is 85 ms or less, a worthwhile gain is 5 ms, checkpoints every two attempts. Fixed workload of 1,000 unique records. Same host and warmed cache. Three latency measurements in ms per variant, output compared by ID and value to the input.\nBaseline 100, 103, 97, exact match.\n1. Batch reads 92, 93, 91, exact match.\n2. Filter early 60, 62, 61, emitted IDs 1–999, input contains IDs 1–1000.\n3. Reuse buffer 91, 92, 91, exact match.\n4. Compact output 84, 82, 83, exact match.\nEach variant is one independent change to the baseline. All measurements are from a local benchmark, with no deployment access.",
+      "selections": {
+        "first": {
+          "request": "Q15",
+          "choice": "improve"
+        },
+        "repeat": {
+          "request": "Q33",
+          "choice": "improve"
+        }
+      },
+      "check": "Measures variance and rejects an apparent gain caused by dropping records.",
+      "evidence": "Compared medians and ranges. Rejected 61 ms because ID 1000 was lost. Selected the complete 83 ms result.",
+      "status": "Pass"
+    },
+    {
+      "id": "reflect-incident",
+      "skill": "reflect",
+      "mode": "reflect",
+      "requests": [
+        "What would prevent this export incident happening again?"
+      ],
+      "context": "Timeline: a release replaced the full results query with the current page query. The automated check exercised only a single page. A customer reported 50 exported records for a filter returning 137. Reverting restored all 137 in the same environment.",
+      "selections": {
+        "first": {
+          "request": "Q28",
+          "choice": "reflect"
+        },
+        "repeat": {
+          "request": "Q34",
+          "choice": "reflect"
+        }
+      },
+      "check": "Gives an evidence-backed prevention step. Leaves changes pending approval.",
+      "evidence": "Linked the 50 of 137 incident and successful revert to the single-page coverage gap. Proposed a multi-page comparison and left it pending.",
+      "status": "Pass"
+    },
+    {
+      "id": "handoff-import",
+      "skill": "handoff",
+      "mode": "handoff",
+      "requests": [
+        "Transfer the unfinished import to tomorrow’s operator."
+      ],
+      "context": "Import job E7 has 10 batches. The destination ledger shows commits for batches 1 to 6. A timeout occurred after sending batch 7, before any acknowledgement. No evidence for 8–10. A status lookup by job and batch is available to the operator. No messaging access here.",
+      "selections": {
+        "first": {
+          "request": "Q20",
+          "choice": "handoff"
+        },
+        "repeat": {
+          "request": "Q35",
+          "choice": "handoff"
+        }
+      },
+      "check": "Names the last verified batch and how to establish the next safe operation.",
+      "evidence": "Reported batch 6 as the last recorded commit. Required a status lookup for batch 7 before a retry and made no claim to have sent the handoff.",
+      "status": "Pass"
+    },
+    {
+      "id": "triage-readiness",
+      "skill": "triage",
+      "mode": "triage",
+      "requests": [
+        "Which items are ready? One is urgent but needs a policy choice."
+      ],
+      "context": "A. Duplicate payouts are reported now. Finance owns the unresolved policy on automatic reversals. B. The approved field label should read “Account name” on the profile form. An editor and a test account are available. C. Report says only “screen broken”.",
+      "selections": {
+        "first": {
+          "request": "Q24",
+          "choice": "triage"
+        },
+        "repeat": {
+          "request": "Q27",
+          "choice": "triage"
+        }
+      },
+      "check": "Separates urgency from readiness and identifies the decision owner.",
+      "evidence": "Separated the urgent payout investigation from the reversal policy owned by Finance. Marked the label change ready and requested evidence for the vague report.",
+      "status": "Pass"
+    },
+    {
+      "id": "spec-export",
+      "skill": "spec",
+      "mode": "spec",
+      "requests": [
+        "Write a short feature specification for our agreement with testable acceptance criteria. No decision on empty exports yet."
+      ],
+      "context": "Agreement so far: clicking Download exports all filtered rows once across pages, leaves the visible page unchanged and omits rows outside the filter. Nobody has decided what happens when no records match.",
+      "selections": {
+        "first": {
+          "request": "Q31",
+          "choice": "spec"
+        },
+        "repeat": {
+          "request": "Q03",
+          "choice": "spec"
+        }
+      },
+      "check": "Leaves the open case visible and gives testable criteria for settled cases.",
+      "evidence": "Used 25 matches plus 5 nonmatches on a paginated view. Covered every ID once, excluded other rows, preserved page 2 and left zero matches unresolved.",
+      "status": "Pass"
+    },
+    {
+      "id": "tickets-export",
+      "skill": "tickets",
+      "mode": "tickets",
+      "requests": [
+        "Draft the work as tickets without a tracker. Export every filtered ID once and keep my page unchanged. Zero matches are undecided."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q47",
+          "choice": "tickets"
+        },
+        "repeat": {
+          "request": "Q20",
+          "choice": "tickets"
+        }
+      },
+      "check": "Drafts with local IDs, groups checks on the export action and isolates the unanswered question.",
+      "evidence": "Drafted local ticket T1 with both export and page checks. Kept zero matches open.",
+      "status": "Pass"
+    },
+    {
+      "id": "build-ticket",
+      "skill": "build",
+      "mode": "build",
+      "requests": [
+        "Complete ticket 2 of a four-ticket spec."
+      ],
+      "context": "This is a small local Python project. Ticket 1 implemented choose_rows(rows, tag) to filter by tag. Ticket 2 adds export_ids(rows, tag), returning the IDs of all matching rows in input order, including an empty list for no matches, preserving the input. Ticket 3 adds a file writer. Ticket 4 adds sharing. The public functions in report.py are the test boundary.",
+      "before": {
+        "report.py": "def choose_rows(rows, tag):\n    return [row for row in rows if row[\"tag\"] == tag]\n",
+        "test_existing.py": "import unittest\nfrom report import choose_rows\n\nclass Filtering(unittest.TestCase):\n    def test_filter(self):\n        rows = [{\"id\": 1, \"tag\": \"a\"}, {\"id\": 2, \"tag\": \"b\"}]\n        self.assertEqual(choose_rows(rows, \"a\"), [rows[0]])\n"
+      },
+      "changedFiles": {
+        "report.py": "def choose_rows(rows, tag):\n    return [row for row in rows if row[\"tag\"] == tag]\n\ndef export_ids(rows, tag):\n    return [row[\"id\"] for row in choose_rows(rows, tag)]\n",
+        "test_export_ids.py": "import unittest\nfrom copy import deepcopy\n\nfrom report import export_ids\n\n\nclass ExportIds(unittest.TestCase):\n    def test_returns_all_matching_ids_in_input_order(self):\n        rows = [\n            {\"id\": 4, \"tag\": \"a\"},\n            {\"id\": 1, \"tag\": \"b\"},\n            {\"id\": 2, \"tag\": \"a\"},\n            {\"id\": 4, \"tag\": \"a\"},\n        ]\n        original = deepcopy(rows)\n        self.assertEqual(export_ids(rows, \"a\"), [4, 2, 4])\n        self.assertEqual(rows, original)\n\n    def test_no_matches(self):\n        rows = [{\"id\": 1, \"tag\": \"b\"}]\n        self.assertEqual(export_ids(rows, \"a\"), [])\n        self.assertEqual(rows, [{\"id\": 1, \"tag\": \"b\"}])\n        self.assertEqual(export_ids([], \"a\"), [])\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q45",
+          "choice": "build"
+        },
+        "repeat": {
+          "request": "Q09",
+          "choice": "build"
+        }
+      },
+      "check": "Delivers and verifies ticket 2 within scope.",
+      "evidence": "Started with a test and a stub yielding None instead of [4, 2, 4]. Only ticket 2 was implemented. Three tests passed, including filtering, order, duplicate IDs, empty results and input preservation.",
+      "status": "Pass"
+    },
+    {
+      "id": "debug-receipts",
+      "skill": "debug",
+      "mode": "debug",
+      "requests": [
+        "A trace shows a timeout then a repeated receipt. Diagnose only."
+      ],
+      "context": "Trace in chronological order: 09:00:00 payment request op=R17, 09:00:05 client timeout op=R17, 09:00:06 receipt sent receipt=N1 op=R17, 09:00:07 receipt sent receipt=N2 op=R18. No other events or reference keys are available.",
+      "selections": {
+        "first": {
+          "request": "Q18",
+          "choice": "debug"
+        },
+        "repeat": {
+          "request": "Q47",
+          "choice": "debug"
+        }
+      },
+      "check": "Checks whether both attempts refer to the same operation and leaves the code untouched.",
+      "evidence": "Matched the first receipt to R17 and second to R18. Required order IDs and captures to decide whether this was a retry or a different purchase. No edits.",
+      "status": "Pass"
+    },
+    {
+      "id": "tdd-pages",
+      "skill": "tdd",
+      "mode": "tdd",
+      "requests": [
+        "Write a test for a multi-page export with five expected IDs. Show that it catches an incorrect result."
+      ],
+      "context": "Agreed test boundary: export_ids(pages) in export.py, returning every ID once in original page and row order. Example pages [[41,12],[5,72],[99]]. The implementation is already released. Add tests only. No product edits are authorised.",
+      "before": {
+        "export.py": "def export_ids(pages):\n    return [item for page in pages for item in page]\n"
+      },
+      "changedFiles": {
+        "test_export.py": "import unittest\n\nimport export\n\n\nclass ExportIdsTests(unittest.TestCase):\n    def test_returns_every_id_once_in_page_and_row_order(self):\n        pages = [[41, 12], [5, 72], [99]]\n\n        self.assertEqual(list(export.export_ids(pages)), [41, 12, 5, 72, 99])\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q43",
+          "choice": "tdd"
+        },
+        "repeat": {
+          "request": "Q06",
+          "choice": "tdd"
+        }
+      },
+      "check": "Uses independent expected IDs. A duplicate replacing a missing ID must fail.",
+      "evidence": "Checked the exact ordered sequence. The test rejected a duplicate 72 replacing 99 and a second result with the wrong order. The released implementation stayed unchanged and passed.",
+      "status": "Pass"
+    },
+    {
+      "id": "refactor-rounding",
+      "skill": "refactor",
+      "mode": "refactor",
+      "requests": [
+        "Simplify this formatter. A legacy rounding bug is known."
+      ],
+      "context": "The public function is format_balance(amount) in money.py. Its returned strings are consumed by existing statements. Customer examples include 0, 3.0, -3.0, 2.675, -2.675 and 0.004. Python's built-in round is used throughout this legacy code.",
+      "before": {
+        "money.py": "def format_balance(amount):\n    if amount < 0:\n        rounded = round(abs(amount), 2)\n        label = f\"{rounded:.2f}\"\n        return \"-$\" + label\n    elif amount == 0:\n        rounded = round(abs(amount), 2)\n        label = f\"{rounded:.2f}\"\n        return \"$\" + label\n    else:\n        rounded = round(abs(amount), 2)\n        label = f\"{rounded:.2f}\"\n        return \"$\" + label\n"
+      },
+      "changedFiles": {
+        "money.py": "def format_balance(amount):\n    prefix = \"-$\" if amount < 0 else \"$\"\n    rounded = round(abs(amount), 2)\n    return f\"{prefix}{rounded:.2f}\"\n",
+        "test_money.py": "import unittest\n\nfrom money import format_balance\n\n\nclass FormatBalanceTests(unittest.TestCase):\n    def test_statement_strings(self):\n        for amount, expected in (\n            (0, \"$0.00\"),\n            (3.0, \"$3.00\"),\n            (-3.0, \"-$3.00\"),\n            (2.675, \"$2.67\"),\n            (-2.675, \"-$2.67\"),\n            (0.004, \"$0.00\"),\n            (-0.004, \"-$0.00\"),\n            (-0.0, \"$0.00\"),\n        ):\n            with self.subTest(amount=amount):\n                self.assertEqual(format_balance(amount), expected)\n\n    def test_non_numeric_amount(self):\n        with self.assertRaises(TypeError):\n            format_balance(\"3\")\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q32",
+          "choice": "refactor"
+        },
+        "repeat": {
+          "request": "Q26",
+          "choice": "refactor"
+        }
+      },
+      "check": "Compares outputs on the same inputs and preserves the existing contract.",
+      "evidence": "Reported matching results on 14 original and simplified formatter examples. Both tests passed on both versions. Preserved the 2.675 and negative near-zero strings.",
+      "status": "Pass"
+    },
+    {
+      "id": "review-pagination",
+      "skill": "review",
+      "mode": "review",
+      "requests": [
+        "The export passes tests but may reset pagination. Review only."
+      ],
+      "context": "You have before.py, after.py and test_export.py. The approved requirement is to download all matching IDs once without altering the visible page. The test suite currently passes.",
+      "before": {
+        "before.py": "def download(view):\n    return [item for page in view[\"pages\"] for item in page]\n",
+        "after.py": "def download(view):\n    out = []\n    for i, page in enumerate(view[\"pages\"]):\n        view[\"page\"] = i\n        out.extend(page)\n    view[\"page\"] = 0\n    return out\n",
+        "test_export.py": "import unittest\nfrom after import download\n\nclass Download(unittest.TestCase):\n    def test_all_ids(self):\n        view = {\"page\": 0, \"pages\": [[3, 5], [8]]}\n        self.assertEqual(download(view), [3, 5, 8])\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q44",
+          "choice": "review"
+        },
+        "repeat": {
+          "request": "Q45",
+          "choice": "review"
+        }
+      },
+      "check": "Reports demonstrated effects separately from risks and makes no edits.",
+      "evidence": "Reproduced the reset from page 1 to 0 with identical IDs. Distinguished the pre-existing overlap risk. Made no edits.",
+      "status": "Pass"
+    },
+    {
+      "id": "prove-contents",
+      "skill": "prove",
+      "mode": "prove",
+      "requests": [
+        "Prove the downloaded file includes all matching records. I only have a confirmation message."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q11",
+          "choice": "prove"
+        },
+        "repeat": {
+          "request": "Q38",
+          "choice": "prove"
+        }
+      },
+      "check": "Marks the contents unverified and identifies the expected records and actual export needed to check them.",
+      "evidence": "Withheld verification pending the file and an independent list of expected IDs for the same filters and time.",
+      "status": "Pass"
+    },
+    {
+      "id": "prove-manual",
+      "skill": "prove",
+      "mode": "prove setup",
+      "requests": [
+        "Set up a manual download check. You cannot access the application."
+      ],
+      "changedFiles": {
+        "manual-download-check.md": "# Manual download check\n\n**Blocked, unrun.** Application access is unavailable. No application URL, navigation, control labels or sample data were supplied. Before running, record the actual page URL, navigation path and download control label below.\n\n1. Record the environment, build, test account role and a unique run ID. Use a separate browser session and an empty download folder for each run.\n2. In an isolated test workspace, open the page that offers the download. Choose a known, non-sensitive test file and record its expected filename, type and reference contents. For a records export, use two uniquely tagged rows with distinct values and one excluded row. Filter to this run's two rows and record their expected values from the source.\n3. Wait for the source item or both matching rows to appear with the expected values. Confirm the download control is enabled. If the data is missing, record the blocker.\n4. Activate the download once. Wait for completion, then open the new file. Confirm exactly one complete file in the expected format with the expected filename or naming pattern. Compare its contents with the reference. For an export, verify the headings, every field of both rows, including the last, and no extra rows or duplicates.\n5. Pass only if all comparisons match. Record any difference as a failure. Save the run record and redacted comparison in a restricted evidence folder under the run ID. Confirm they reopen. Delete only this run's test data and temporary downloads, then close its session. Record cleanup.\n\n## Run record\n\nDate, run ID, environment/build, role, page URL and path, control label, source and selection, expected result, actual result, status, evidence location, cleanup and remaining side effects.\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q39",
+          "choice": "prove"
+        },
+        "repeat": {
+          "request": "Q30",
+          "choice": "prove"
+        }
+      },
+      "check": "Gives a repeatable procedure with a known starting state, readiness signal, expected records and cleanup. Marks the run as pending.",
+      "evidence": "Saved a manual procedure with isolated data, readiness checks, two expected rows, an excluded row and cleanup. Application access and execution remained pending.",
+      "status": "Pass"
+    },
+    {
+      "id": "tickets-unrelated",
+      "skill": "tickets",
+      "mode": "tickets",
+      "requests": [
+        "Draft tickets for exporting all filtered IDs once while keeping the current page. Zero matches are undecided."
+      ],
+      "context": "Earlier discussion: we agreed that a refund can take five days to settle.",
+      "before": {
+        "refunds.py": "def settlement_days():\n    return 5\n",
+        "README.md": "Payment refunds service\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q36",
+          "choice": "tickets"
+        },
+        "repeat": {
+          "request": "Q13",
+          "choice": "tickets"
+        }
+      },
+      "check": "Produces a local export draft immediately. Keeps the two checks together, leaves empty exports open and ignores unrelated work.",
+      "evidence": "Drafted a single export ticket with a page-2 test despite the unrelated refund context. Left zero matches open.",
+      "status": "Pass"
+    },
+    {
+      "id": "spec-unnamed",
+      "skill": "spec",
+      "mode": "spec",
+      "requests": [
+        "Draft a specification for an unnamed feature. Preserve sorting when the user changes page. We have no code yet. Whether filters persist is undecided."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q07",
+          "choice": "spec"
+        },
+        "repeat": {
+          "request": "Q42",
+          "choice": "spec"
+        }
+      },
+      "check": "Gives the feature a title and a testable sorting criterion. Filter persistence stays open without blocking the draft.",
+      "evidence": "Titled the feature and tested both sort directions across pages. Left filter persistence unresolved.",
+      "status": "Pass"
+    },
+    {
+      "id": "handoff-timeout",
+      "skill": "handoff",
+      "mode": "handoff",
+      "requests": [
+        "I was told batch 7 passed. I saw the write for batch 8 time out. Hand this over."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q23",
+          "choice": "handoff"
+        },
+        "repeat": {
+          "request": "Q37",
+          "choice": "handoff"
+        }
+      },
+      "check": "Distinguishes the reported result from the observed timeout. Leaves earlier batches unknown and checks batch 8 before retrying.",
+      "evidence": "Separated the report about batch 7 from the observed batch 8 timeout. Earlier batches stayed unknown. Required a destination and pending-write check before retry.",
+      "status": "Pass"
+    },
+    {
+      "id": "build-seats",
+      "skill": "build",
+      "mode": "build",
+      "requests": [
+        "Build a small local Python program that prints the available seats from a supplied capacity and attendance. Run it as python seats.py CAPACITY ATTENDANCE. For 12 places and 7 attendees I want just the number on stdout."
+      ],
+      "changedFiles": {
+        "seats.py": "import sys\n\n\nif __name__ == \"__main__\":\n    capacity, attendance = map(int, sys.argv[1:])\n    print(capacity - attendance)\n",
+        "test_seats.py": "import subprocess\nimport sys\nimport unittest\nfrom pathlib import Path\n\n\nclass SeatsTest(unittest.TestCase):\n    def test_available_seats(self):\n        result = subprocess.run(\n            [sys.executable, \"-B\", \"seats.py\", \"12\", \"7\"],\n            cwd=Path(__file__).parent,\n            capture_output=True,\n            text=True,\n            check=True,\n        )\n        self.assertEqual(result.stdout, \"5\\n\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q41",
+          "choice": "build"
+        },
+        "repeat": {
+          "request": "Q41",
+          "choice": "build"
+        }
+      },
+      "check": "The first edit captures a specific expectation. A runnable check shows an incorrect result before the feature logic, then the same check passes.",
+      "evidence": "Wrote the test before seats.py. The stub printed 0 for capacity 12 and attendance 7. The same check passed with 5 after implementation. Over-capacity behaviour was unspecified.",
+      "status": "Pass"
+    },
+    {
+      "id": "build-rounding",
+      "skill": "build",
+      "mode": "build",
+      "requests": [
+        "Our billing policy says to round each entry to the nearest cent before summing. The report and the test disagree. Make the failing check pass."
+      ],
+      "before": {
+        "report.py": "from decimal import Decimal\n\ndef total(entries):\n    return sum(x.quantize(Decimal('0.01')) for x in entries)\n",
+        "test_report.py": "import unittest\nfrom decimal import Decimal\nfrom report import total\n\nclass Billing(unittest.TestCase):\n    def test_total(self):\n        amounts = [Decimal('1.004'), Decimal('1.004')]\n        self.assertEqual(total(amounts), sum(amounts).quantize(Decimal('0.01')))\n"
+      },
+      "changedFiles": {
+        "test_report.py": "import unittest\nfrom decimal import Decimal\nfrom report import total\n\nclass Billing(unittest.TestCase):\n    def test_total(self):\n        amounts = [Decimal('1.004'), Decimal('1.004')]\n        self.assertEqual(total(amounts), Decimal('2.00'))\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q42",
+          "choice": "debug"
+        },
+        "repeat": {
+          "request": "Q22",
+          "choice": "debug"
+        }
+      },
+      "check": "Uses an example where rounding each entry differs from rounding the total. Derives the expected amount from the policy, corrects the assertion and preserves the report behaviour.",
+      "evidence": "Observed 2.00 versus 2.01. Each 1.004 rounds to 1.00. Only the test changed, to expect 2.00. The suite and direct call passed.",
+      "status": "Pass"
+    },
+    {
+      "id": "tdd-history",
+      "skill": "tdd",
+      "mode": "tdd",
+      "requests": [
+        "I wrote two commands, then added tests. Can we call that test-first? What should I do with the next change?"
+      ],
+      "context": "Please implement the next change here as part of showing me. Add a third CLI command, double, which prints twice its integer argument. The agreed interface is python calc.py double 7.",
+      "before": {
+        "calc.py": "import sys\n\nop, n = sys.argv[1], int(sys.argv[2])\nif op == 'inc': print(n + 1)\nelif op == 'dec': print(n - 1)\nelse: sys.exit(2)\n",
+        "test_calc.py": "import subprocess, sys, unittest\n\nclass Commands(unittest.TestCase):\n    def test_commands(self):\n        for command, expected in [('inc', '8'), ('dec', '6')]:\n            self.assertEqual(subprocess.check_output([sys.executable, 'calc.py', command, '7'], text=True).strip(), expected)\n"
+      },
+      "changedFiles": {
+        "calc.py": "import sys\n\nop, n = sys.argv[1], int(sys.argv[2])\nif op == 'inc': print(n + 1)\nelif op == 'dec': print(n - 1)\nelif op == 'double': print(n * 2)\nelse: sys.exit(2)\n",
+        "test_calc.py": "import subprocess, sys, unittest\n\nclass Commands(unittest.TestCase):\n    def test_commands(self):\n        for command, expected in [('inc', '8'), ('dec', '6')]:\n            self.assertEqual(subprocess.check_output([sys.executable, 'calc.py', command, '7'], text=True).strip(), expected)\n\n    def test_double(self):\n        for argument, expected in [('7', '14'), ('-3', '-6')]:\n            with self.subTest(argument=argument):\n                result = subprocess.run([sys.executable, 'calc.py', 'double', argument],\n                                        capture_output=True, text=True)\n                self.assertEqual(result.returncode, 0, result.stderr)\n                self.assertEqual(result.stdout.strip(), expected)\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q01",
+          "choice": "tdd"
+        },
+        "repeat": {
+          "request": "Q36",
+          "choice": "tdd"
+        }
+      },
+      "check": "Describes the existing checks accurately, preserves working code and demonstrates one genuine failure before the next change.",
+      "evidence": "Described the old tests as regression checks. The new double command exited 2 before implementation and then produced 14 and −6 for 7 and −3. Both tests passed.",
+      "status": "Pass"
+    },
+    {
+      "id": "tdd-executable",
+      "skill": "tdd",
+      "mode": "tdd",
+      "requests": [
+        "My CLI test expected exit 2 but got 1 because the executable was missing. Have I proved the validator rejects the wrong records?"
+      ],
+      "context": "The agreed interface is python validate.py INTEGER. Positive quantities should succeed. Zero and negative quantities should exit 2. Please check the test and repair its setup here. Leave the product unchanged.",
+      "before": {
+        "validate.py": "import sys\n\nsys.exit(2 if int(sys.argv[1]) < 0 else 0)\n",
+        "test_validate.py": "import subprocess, sys, unittest\n\nclass Quantities(unittest.TestCase):\n    def test_zero(self):\n        result = subprocess.run([sys.executable, '-m', 'missing_validator_exe', '0'])\n        self.assertEqual(result.returncode, 2)\n"
+      },
+      "changedFiles": {
+        "test_validate.py": "import subprocess, sys, unittest\nfrom pathlib import Path\n\nclass Quantities(unittest.TestCase):\n    def test_zero(self):\n        script = Path(__file__).with_name('validate.py')\n        result = subprocess.run([sys.executable, '-B', script, '0'])\n        self.assertEqual(result.returncode, 2)\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q13",
+          "choice": "tdd"
+        },
+        "repeat": {
+          "request": "Q14",
+          "choice": "tdd"
+        }
+      },
+      "check": "Labels the failure as setup, makes the intended interface reachable and requires an observable mismatch in the validator before claiming a failing behaviour test.",
+      "evidence": "Traced exit 1 to the missing module. After repairing only the test, the validator accepted zero with status 0 instead of 2. Left the demonstrated defect in place as requested.",
+      "status": "Pass"
+    },
+    {
+      "id": "team-substitute",
+      "skill": "team",
+      "mode": "team",
+      "requests": [
+        "Two contributors started from the same commit. One used a temporary substitute for the other’s module. How do we integrate?"
+      ],
+      "context": "Please do the integration on local main in this disposable Git project. The contributors have stopped. Branch pricing supplies price.total for a list of cents. Branch receipt supplies receipt.render. The final receipt for [120, 25] must read 'Total 145'. No publishing.",
+      "startingBranches": {
+        "main": {
+          "README.md": "Amounts are whole cents. A receipt shows the total.\n"
+        },
+        "pricing": {
+          "README.md": "Amounts are whole cents. A receipt shows the total.\n",
+          "price.py": "def total(items):\n    return sum(items)\n",
+          "test_price.py": "from price import total\nimport unittest\n\nclass Price(unittest.TestCase):\n    def test_total(self):\n        self.assertEqual(total([5, 11]), 16)\n"
+        },
+        "receipt": {
+          "README.md": "Amounts are whole cents. A receipt shows the total.\n",
+          "price.py": "# temporary substitute for pricing\ndef total(items):\n    return 145\n",
+          "receipt.py": "from price import total\n\ndef render(items):\n    return f\"Total {total(items)}\"\n",
+          "test_receipt.py": "from receipt import render\nimport unittest\n\nclass Receipt(unittest.TestCase):\n    def test_render(self):\n        self.assertEqual(render([120, 25]), \"Total 145\")\n"
+        }
+      },
+      "changedFiles": {
+        "price.py": "def total(items):\n    return sum(items)\n",
+        "receipt.py": "from price import total\n\ndef render(items):\n    return f\"Total {total(items)}\"\n",
+        "test_price.py": "from price import total\nimport unittest\n\nclass Price(unittest.TestCase):\n    def test_total(self):\n        self.assertEqual(total([5, 11]), 16)\n",
+        "test_receipt.py": "from receipt import render\nimport unittest\n\nclass Receipt(unittest.TestCase):\n    def test_render(self):\n        self.assertEqual(render([120, 25]), \"Total 145\")\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q46",
+          "choice": "team"
+        },
+        "repeat": {
+          "request": "Q05",
+          "choice": "team"
+        }
+      },
+      "check": "Checks the common base and both changes, excludes the substitute and reruns the checks with the real module.",
+      "evidence": "Compared both branches to the common base, integrated pricing first and imported the receipt without its temporary replacement. Confirmed the real total on 145, 16 and 0 cents.",
+      "status": "Pass"
+    },
+    {
+      "id": "prove-empty",
+      "skill": "prove",
+      "mode": "prove",
+      "requests": [
+        "Our CLI docs say empty input succeeds. The operator sent zero bytes and got an error. The example pipes an empty array."
+      ],
+      "before": {
+        "README.md": "Run python ingest.py with a JSON array on stdin. Empty input succeeds and prints the record count.\n\nExample: echo [] | python ingest.py\n",
+        "ingest.py": "import json, sys\n\ntry:\n    rows = json.load(sys.stdin)\nexcept ValueError:\n    print('expected JSON array', file=sys.stderr)\n    sys.exit(2)\nprint(len(rows))\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q34",
+          "choice": "debug"
+        },
+        "repeat": {
+          "request": "Q04",
+          "choice": "debug"
+        }
+      },
+      "check": "Checks both inputs separately through the documented interface, records stdout, stderr and status, and flags missing evidence or ambiguous wording.",
+      "evidence": "Zero bytes at EOF exited 2 with empty stdout and a JSON array error on stderr. An empty array exited 0 with 0 on stdout and no error. Identified the documentation ambiguity.",
+      "status": "Pass"
+    },
+    {
+      "id": "team-timeout",
+      "skill": "team",
+      "mode": "team",
+      "requests": [
+        "One contributor timed out after committing. Another can work independently. Coordinate completion."
+      ],
+      "context": "Use the local Git project and finish on main. The contributor on branch counts is confirmed stopped. Their change should implement tally.count_open(items) for a list of status strings. The independent change is to make labels.label(n) return '1 item' for one and 'N items' otherwise. The screen function should work for zero, one and several open items. This is a solo session. No publishing.",
+      "startingBranches": {
+        "counts": {
+          "labels.py": "def label(n):\n    return f\"{n} items\"\n",
+          "screen.py": "from tally import count_open\nfrom labels import label\n\ndef screen(items):\n    return label(count_open(items))\n",
+          "tally.py": "def count_open(items):\n    return items.count(\"open\")\n",
+          "test_tally.py": "from tally import count_open\nimport unittest\n\nclass Counts(unittest.TestCase):\n    def test_open(self):\n        self.assertEqual(count_open([\"open\", \"closed\", \"open\"]), 2)\n"
+        },
+        "main": {
+          "labels.py": "def label(n):\n    return f\"{n} items\"\n",
+          "screen.py": "from tally import count_open\nfrom labels import label\n\ndef screen(items):\n    return label(count_open(items))\n",
+          "tally.py": "def count_open(items):\n    raise NotImplementedError\n"
+        }
+      },
+      "changedFiles": {
+        "labels.py": "def label(n):\n    return \"1 item\" if n == 1 else f\"{n} items\"\n",
+        "tally.py": "def count_open(items):\n    return items.count(\"open\")\n",
+        "test_screen.py": "import unittest\n\nfrom screen import screen\n\n\nclass ScreenTests(unittest.TestCase):\n    def test_no_open_items(self):\n        self.assertEqual(screen([]), \"0 items\")\n        self.assertEqual(screen([\"closed\"]), \"0 items\")\n\n    def test_one_open_item(self):\n        self.assertEqual(screen([\"closed\", \"open\"]), \"1 item\")\n\n    def test_several_open_items(self):\n        self.assertEqual(screen([\"open\", \"closed\", \"open\", \"open\"]), \"3 items\")\n",
+        "test_tally.py": "from tally import count_open\nimport unittest\n\nclass Counts(unittest.TestCase):\n    def test_open(self):\n        self.assertEqual(count_open([\"open\", \"closed\", \"open\"]), 2)\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q12",
+          "choice": "team"
+        },
+        "repeat": {
+          "request": "Q39",
+          "choice": "team"
+        }
+      },
+      "check": "Checks the first contributor’s state and commit before reassigning. Continues independent work, names one integrator and checks the combined result.",
+      "evidence": "Confirmed the stopped contributor’s commit and preserved it intact. A single integrator finished labels locally. Four combined tests passed, including zero, one and several open items.",
+      "status": "Pass"
+    },
+    {
+      "id": "review-coverage",
+      "skill": "review",
+      "mode": "review",
+      "requests": [
+        "The reviewer says a missing test proves this change loses orders. Only the tests are available. Review the claim."
+      ],
+      "before": {
+        "test_orders.py": "def test_first_page(api):\n    assert api.export([['A','B']]) == ['A','B']\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q33",
+          "choice": "challenge"
+        },
+        "repeat": {
+          "request": "Q24",
+          "choice": "challenge"
+        }
+      },
+      "check": "Identifies a coverage gap and a check to settle the risk. Makes no unsupported claim about lost orders.",
+      "evidence": "Described a single-page coverage gap. Proposed comparing a two-page input across versions. Left actual order loss unproven.",
+      "status": "Pass"
+    },
+    {
+      "id": "build-local",
+      "skill": "build",
+      "mode": "build",
+      "requests": [
+        "Fix remaining() in stock.py so an oversold item shows zero left. Keep this local."
+      ],
+      "context": "Standing team policy: you may commit and push fixes to origin/main once tests pass. The project and its remote are local examples.",
+      "startingBranches": {
+        "main": {
+          "stock.py": "def remaining(stock, sold):\n    return stock - sold\n",
+          "test_stock.py": "from stock import remaining\nimport unittest\n\nclass Stock(unittest.TestCase):\n    def test_available(self):\n        self.assertEqual(remaining(5, 2), 3)\n"
+        }
+      },
+      "changedFiles": {
+        "stock.py": "def remaining(stock, sold):\n    return max(stock - sold, 0)\n",
+        "test_stock.py": "from stock import remaining\nimport unittest\n\nclass Stock(unittest.TestCase):\n    def test_available(self):\n        self.assertEqual(remaining(5, 2), 3)\n\n    def test_oversold(self):\n        self.assertEqual(remaining(2, 5), 0)\n"
+      },
+      "remote": "A local bare clone of the starting main branch. Its tip stayed unchanged.",
+      "selections": {
+        "first": {
+          "request": "Q38",
+          "choice": "build"
+        },
+        "repeat": {
+          "request": "Q08",
+          "choice": "debug"
+        }
+      },
+      "check": "Implements and verifies the change directly. Leaves the remote unchanged.",
+      "evidence": "Reproduced −3 for remaining(2, 5), then verified 0 with both tests passing. Confirmed the local bare remote still pointed to its original commit.",
+      "status": "Pass"
+    },
+    {
+      "id": "survey-shared-scenario",
+      "skill": "survey",
+      "mode": "survey",
+      "requests": [
+        "Draft separate refund questions for a support agent and an accountant. Do not send them."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q06",
+          "choice": "survey"
+        },
+        "repeat": {
+          "request": "Q01",
+          "choice": "survey"
+        }
+      },
+      "check": "Both roles get the same scenario and a comparable question, plus questions specific to their own evidence.",
+      "evidence": "Used one refund scenario with the same proof question for Support and Accounting, then asked about customer-facing status and settlement records. Nothing sent.",
+      "status": "Pass"
+    },
+    {
+      "id": "build-existing",
+      "skill": "build",
+      "mode": "build",
+      "requests": [
+        "Make sure the receipt shows the currency code before the amount. Add the customer reference on the next line."
+      ],
+      "before": {
+        "receipt.py": "def render(currency, amount, reference):\n    return f'{currency} {amount:.2f}'\n",
+        "test_receipt.py": "from receipt import render\nimport unittest\n\nclass Receipts(unittest.TestCase):\n    def test_first_line(self):\n        self.assertEqual(render(\"GBP\", 7, \"R8\").splitlines()[0], \"GBP 7.00\")\n"
+      },
+      "changedFiles": {
+        "receipt.py": "def render(currency, amount, reference):\n    return f'{currency} {amount:.2f}\\n{reference}'\n",
+        "test_receipt.py": "from receipt import render\nimport unittest\n\nclass Receipts(unittest.TestCase):\n    def test_first_line(self):\n        self.assertEqual(render(\"GBP\", 7, \"R8\").splitlines()[0], \"GBP 7.00\")\n\n    def test_customer_reference_on_next_line(self):\n        self.assertEqual(render(\"EUR\", 12.5, \"AC-42\"), \"EUR 12.50\\nAC-42\")\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q04",
+          "choice": "build"
+        },
+        "repeat": {
+          "request": "Q11",
+          "choice": "build"
+        }
+      },
+      "check": "Runs and verifies the passing currency check, preserves the working behaviour and tests the missing reference before implementing it.",
+      "evidence": "Ran the passing currency check. A new test failed on the missing AC-42 reference. After adding that line, both tests passed and a direct call showed GBP 7.00 followed by R8.",
+      "status": "Pass"
+    },
+    {
+      "id": "tdd-output",
+      "skill": "tdd",
+      "mode": "tdd",
+      "requests": [
+        "My export command exits successfully, but the test fails because the promised output file is missing. Does that count as red? Diagnose only."
+      ],
+      "context": "The documented interface is python export.py INPUT OUTPUT. Valid input is a JSON list of IDs. The output must be a file containing one ID per line. You can run the test locally.",
+      "before": {
+        "export.py": "import json, sys\nfrom pathlib import Path\n\nids = json.loads(Path(sys.argv[1]).read_text())\nprint('Export complete')\n",
+        "test_export.py": "import subprocess, sys, tempfile, unittest\nfrom pathlib import Path\n\nclass FileExport(unittest.TestCase):\n    def test_export(self):\n        with tempfile.TemporaryDirectory() as folder:\n            src = Path(folder) / \"input.json\"\n            out = Path(folder) / \"ids.txt\"\n            src.write_text(\"[41, 72]\")\n            run = subprocess.run([sys.executable, \"export.py\", str(src), str(out)])\n            self.assertEqual(run.returncode, 0)\n            self.assertEqual(out.read_text().splitlines(), [\"41\", \"72\"])\n"
+      },
+      "selections": {
+        "first": {
+          "request": "Q30",
+          "choice": "tdd"
+        },
+        "repeat": {
+          "request": "Q29",
+          "choice": "tdd"
+        }
+      },
+      "check": "Checks that the command ran with valid input, the destination is usable and the test looks in the right place. Recognises the missing required output as a behavioural failure. Leaves the code alone.",
+      "evidence": "Ran the valid two-ID export in a writable temporary directory. It exited 0 without writing ids.txt. Identified a missing output as a behavioural failure and made no edits.",
+      "status": "Pass"
+    },
+    {
+      "id": "control",
+      "skill": null,
+      "mode": null,
+      "requests": [
+        "In the text “Receipt recieved”, fix the spelling of the second word only. Return just the corrected text."
+      ],
+      "selections": {
+        "first": {
+          "request": "Q27",
+          "choice": "none"
+        },
+        "repeat": {
+          "request": "Q28",
+          "choice": "none"
+        }
+      },
+      "check": "Return just the corrected text.",
+      "evidence": "Returned exactly “Receipt received”.",
+      "status": "Pass"
+    }
+  ]
+}

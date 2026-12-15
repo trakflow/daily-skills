@@ -1,6 +1,6 @@
 ---
 name: prove
-description: "Verify a claim about a working result through the actual user or consumer interface. Also use to set up or maintain a repeatable verification procedure on request."
+description: "Verify a result through the actual user or consumer interface. Check what happens when documentation, examples and observed behaviour disagree. Set up or maintain repeatable checks on request."
 ---
 
 # PROVE

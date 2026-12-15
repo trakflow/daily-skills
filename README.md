@@ -159,9 +159,9 @@ python tests/check.py
 python -B tests/check_hosts.py
 ```
 
-The first command checks the manifests, skill files, catalogue, dependency references and documentation links. The second uses temporary profiles and requires all three CLIs on your path. To check selected tools, run `python -B tests/check_hosts.py pi codex`.
+The first command checks the manifests, skill files, catalogue, dependency references, behaviour case IDs and modes, and documentation links. The second uses temporary profiles and requires all three CLIs on your path. To check selected tools, run `python -B tests/check_hosts.py pi codex`.
 
-All three CLIs [discovered each skill exactly once](tests/runs/2026-12-15-hosts.md). To test behaviour, use the [example requests](tests/cases.md) in fresh conversations with one skill at a time. See the [GRILL domain modelling results](tests/runs/2026-12-15-grill-domain.md) and [skill name changes](tests/runs/2026-12-15-names.md).
+All three CLIs [discovered each skill exactly once](tests/runs/2026-12-15-hosts.md). To test behaviour, use the [example requests](tests/cases.md) in fresh conversations with one skill at a time. See the [isolated results](tests/runs/2026-12-15-isolation.md) and [blind skill selection results](tests/runs/2026-12-15-selection.md). Earlier checks cover [GRILL domain modelling](tests/runs/2026-12-15-grill-domain.md) and [skill name changes](tests/runs/2026-12-15-names.md).
 
 When editing a skill, keep all its modes in the same `SKILL.md`. Write in plain British English. Include a concrete example where two interpretations could lead to different actions. Say when to stop, what to report and what remains uncertain.
 
